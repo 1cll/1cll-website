@@ -57,9 +57,12 @@ const lastUpdated = 'December 21, 2026';
             <h3>2.1 Information You Provide</h3>
             <ul>
               <li>Account information (email address, name)</li>
+              <li>Profile information. Your display name is visible to other users in the feed, teams, and rankings</li>
               <li>Running and fitness data you enter or upload (including notes, body weight, and goal races)</li>
               <li>Screenshots you upload for automatic data extraction</li>
               <li>What you write to the AI coach, and photos you ask the AI to read (meals, shoes, screenshots)</li>
+              <li>GPS tracks recorded when you track a run in the app, and routes you save</li>
+              <li>Team messages, feed comments, follows, and requests to human coaches. These are visible to the other party or to other users</li>
               <li>Contact form submissions</li>
             </ul>
             
@@ -68,6 +71,7 @@ const lastUpdated = 'December 21, 2026';
               <li>Device information (device type, operating system)</li>
               <li>Usage data (features used, time spent)</li>
               <li>Log data (IP address, browser type)</li>
+              <li>Device tokens used to deliver notifications</li>
             </ul>
             
             <h3>2.3 Third-Party Data</h3>
@@ -75,6 +79,7 @@ const lastUpdated = 'December 21, 2026';
               <li>Data from Garmin Connect (if connected)</li>
               <li>Data from Apple Health (if connected)</li>
               <li>Authentication data when you sign in with Google or Apple (received through Firebase Authentication)</li>
+              <li>In-App Purchase transaction records (from Apple; payment details such as card numbers never reach us)</li>
             </ul>
           </section>
           
@@ -108,7 +113,7 @@ const lastUpdated = 'December 21, 2026';
             
             <h3>2A.3 Garmin Data Storage and Retention</h3>
             <ul>
-              <li>Garmin data is stored, like your other records, on servers we manage in Japan (see Section 7)</li>
+              <li>Garmin data is stored on servers we manage in Japan (see Section 7)</li>
               <li>We retain only the data necessary for providing our services</li>
               <li>Historical activity data is retained while your account is active</li>
               <li>You can request deletion of all Garmin-sourced data at any time</li>
@@ -211,7 +216,14 @@ const lastUpdated = 'December 21, 2026';
             <ul>
               <li><strong>Xserver VPS:</strong> Our servers that store your records (in Japan)</li>
               <li><strong>Cloudflare R2:</strong> Storage for data backups</li>
-              <li><strong>Firebase Authentication (Google):</strong> Verifying sign-in (with a Google or Apple account). It is not used to store your records</li>
+              <li><strong>Firebase (Google):</strong> Used for the following
+                <ul>
+                  <li>Firebase Authentication: Verifying sign-in with a Google or Apple account</li>
+                  <li>Cloud Firestore: Storing some of your records (runs tracked in the app and runs imported from Apple Health) and device tokens for notifications</li>
+                  <li>Firebase Cloud Messaging: Registering your device for notifications</li>
+                  <li>Firebase Storage: Storing photos you add when you finish tracking a run</li>
+                </ul>
+              </li>
               <li><strong>Google Cloud Vertex AI (Gemini):</strong> AI coach features. We send records only for users who have consented to sending them to the AI (see Section 2B)</li>
               <li><strong>Sentry:</strong> App error reports (no screenshots of your screen are sent)</li>
               <li><strong>Apple Push Notification service:</strong> Delivering notifications</li>
@@ -256,8 +268,12 @@ const lastUpdated = 'December 21, 2026';
             <p>
               Your Run Diary records (runs, profile, body weight and other body records, and so on) are stored in
               a database on servers we manage (an Xserver VPS in Japan). Photos and other files are stored on the
-              same servers. Nightly backups are stored in Cloudflare R2. We use Firebase Authentication (Google)
-              to verify sign-in, but not to store your records.
+              same servers. Nightly backups are stored in Cloudflare R2.
+            </p>
+            <p>
+              In addition, some of your records (runs tracked in the app and runs imported from Apple Health) and device
+              tokens for notifications are also stored in Google's Firebase (Cloud Firestore). Photos you add when you
+              finish tracking a run may be stored in Firebase Storage. We use Firebase Authentication to verify sign-in.
             </p>
             <p>
               We retain your data for as long as your account is active or as needed to provide services.
@@ -279,13 +295,14 @@ const lastUpdated = 'December 21, 2026';
             <h2>9. International Data Transfers</h2>
             <p>
               Your personal data may be transferred to and processed in countries outside your country of residence,
-              including Japan and the United States. Your Run Diary records are stored on servers in Japan, but the
-              following are processed outside Japan, such as in the United States:
+              including Japan and the United States. Your Run Diary records are stored on our servers in Japan, but the
+              following may be stored or processed outside Japan, such as in the United States:
             </p>
             <ul>
               <li>What we send to the AI if you have consented: processed in a Google Cloud region in the United States (see Section 2B)</li>
               <li>Error reports (Sentry): processed in the United States</li>
-              <li>Sign-in verification (Firebase Authentication) and backups (Cloudflare R2): may be processed outside Japan</li>
+              <li>Firebase (sign-in verification, storage of some records and notification device tokens, and photo storage): may be stored or processed outside Japan</li>
+              <li>Backups in Cloudflare R2: may be stored outside Japan</li>
             </ul>
             <p>
               For transfers from the EEA, we rely on:
