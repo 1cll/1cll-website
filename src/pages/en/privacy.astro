@@ -2,6 +2,8 @@
 import Layout from '../../layouts/Layout.astro';
 import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
+
+const lastUpdated = 'December 21, 2026';
 ---
 
 <Layout 
@@ -15,7 +17,7 @@ import Footer from '../../components/Footer.astro';
     <section class="hero">
       <div class="container">
         <h1>Privacy Policy</h1>
-        <p class="subtitle">Last updated: January 9, 2026</p>
+        <p class="subtitle">Last updated: {lastUpdated}</p>
       </div>
     </section>
     
@@ -43,7 +45,7 @@ import Footer from '../../components/Footer.astro';
             <h3>1.2 Legal Basis for Processing (GDPR)</h3>
             <p>If you are located in the European Economic Area (EEA), we process your personal data based on the following legal grounds:</p>
             <ul>
-              <li><strong>Consent:</strong> When you explicitly consent to data processing (e.g., connecting Garmin Connect)</li>
+              <li><strong>Consent:</strong> When you explicitly consent to data processing (e.g., connecting Garmin Connect, sending your records to the AI coach)</li>
               <li><strong>Contract Performance:</strong> To provide the services you have requested</li>
               <li><strong>Legitimate Interests:</strong> To improve our services, ensure security, and prevent fraud</li>
               <li><strong>Legal Obligations:</strong> To comply with applicable laws and regulations</li>
@@ -55,9 +57,9 @@ import Footer from '../../components/Footer.astro';
             <h3>2.1 Information You Provide</h3>
             <ul>
               <li>Account information (email address, name)</li>
-              <li>Running and fitness data you enter or upload</li>
+              <li>Running and fitness data you enter or upload (including notes, body weight, and goal races)</li>
               <li>Screenshots you upload for automatic data extraction</li>
-              <li>Communications with AI coach</li>
+              <li>What you write to the AI coach, and photos you ask the AI to read (meals, shoes, screenshots)</li>
               <li>Contact form submissions</li>
             </ul>
             
@@ -72,7 +74,7 @@ import Footer from '../../components/Footer.astro';
             <ul>
               <li>Data from Garmin Connect (if connected)</li>
               <li>Data from Apple Health (if connected)</li>
-              <li>Authentication data from Google Sign-In</li>
+              <li>Authentication data when you sign in with Google or Apple (received through Firebase Authentication)</li>
             </ul>
           </section>
           
@@ -106,7 +108,7 @@ import Footer from '../../components/Footer.astro';
             
             <h3>2A.3 Garmin Data Storage and Retention</h3>
             <ul>
-              <li>Garmin data is stored securely in Firebase with encryption at rest</li>
+              <li>Garmin data is stored, like your other records, on servers we manage in Japan (see Section 7)</li>
               <li>We retain only the data necessary for providing our services</li>
               <li>Historical activity data is retained while your account is active</li>
               <li>You can request deletion of all Garmin-sourced data at any time</li>
@@ -115,7 +117,7 @@ import Footer from '../../components/Footer.astro';
             <h3>2A.4 Garmin Data Sharing</h3>
             <ul>
               <li>Your Garmin data is <strong>never sold</strong> to third parties</li>
-              <li>Garmin data is processed by Google Gemini AI solely to generate personalized coaching responses</li>
+              <li>Garmin data is sent to AI (Gemini on Google Cloud Vertex AI) only if you have consented to sending your data to the AI, and is used solely to generate coaching responses and suggestions (see Section 2B)</li>
               <li>No Garmin data is shared with advertisers or marketing platforms</li>
               <li>Aggregated, anonymized statistics may be used for service improvement</li>
             </ul>
@@ -131,12 +133,64 @@ import Footer from '../../components/Footer.astro';
               <li>You can request complete deletion of all Garmin-sourced data by contacting us at <a href="mailto:hello@1cll.com">hello@1cll.com</a></li>
             </ul>
           </section>
-          
+
+          <section class="doc-section">
+            <h2>2B. Sending Your Records to the AI Coach</h2>
+            <p>
+              Run Diary's coaching chat, daily suggestions, reviews, and similar features are created by sending
+              your records to an AI provider. We send your records to the AI only if you consent. The first time
+              you use an AI feature, the app shows you what is sent, where it goes, and how to stop it, and we
+              send nothing until you agree. If you do not consent, you can still use your records and charts as usual.
+            </p>
+
+            <h3>2B.1 What We Send</h3>
+            <ul>
+              <li>Your runs (distance, time, pace, heart rate, laps)</li>
+              <li>Effort, mood and condition, injuries, body weight, and goal races</li>
+              <li>What you write when you ask the AI coach a question</li>
+              <li>Photos you ask the AI to read (meals, shoes, screenshots)</li>
+              <li>Notes you wrote on your records, only if you turn on "メモも送る" (Also send notes). This setting is off by default.</li>
+            </ul>
+            <p>We do not send your name or email address.</p>
+
+            <h3>2B.2 Where It Goes</h3>
+            <p>
+              Google's Gemini, through Google Cloud Vertex AI. The data is processed in a Google Cloud region
+              in the United States.
+            </p>
+
+            <h3>2B.3 Not Used for AI Training</h3>
+            <p>
+              The data you send is not used to train Google's AI models. Google Cloud's Service Specific Terms
+              state that Google will not use the data we send to train or fine-tune any AI/ML models without
+              our prior permission or instruction.
+            </p>
+
+            <h3>2B.4 How to Stop</h3>
+            <p>
+              In the app, go to the "その他" (Other) tab → "プロフィール設定" (Profile Settings) →
+              "プライバシー設定" (Privacy Settings) and turn off "AI に送る" (Send to AI). Sending to the AI stops,
+              and you can still use your records and charts as usual. You can also turn "メモも送る"
+              (Also send notes) on or off at any time on the same screen.
+            </p>
+            <p>
+              Turning it off does not remove coaching replies, reviews, or other text the AI created before then
+              from the app.
+            </p>
+
+            <h3>2B.5 Record of Your Consent</h3>
+            <p>
+              We record on our servers when you consented, which version of the explanation you agreed to, and
+              your "メモも送る" (Also send notes) choice. If you turn off "AI に送る" (Send to AI), the record of
+              when you consented is kept. If you delete your account, this record is deleted as well.
+            </p>
+          </section>
+
           <section class="doc-section">
             <h2>3. How We Use Your Information</h2>
             <ul>
               <li>To provide and maintain our services</li>
-              <li>To personalize AI coaching and recommendations</li>
+              <li>To personalize AI coaching and recommendations (if you have consented to sending your records to the AI)</li>
               <li>To generate training plans and pacing strategies</li>
               <li>To improve our services and develop new features</li>
               <li>To communicate with you about updates and support</li>
@@ -148,9 +202,22 @@ import Footer from '../../components/Footer.astro';
             <h2>4. Data Sharing</h2>
             <p>We do not sell your personal information. We may share your data with:</p>
             <ul>
-              <li><strong>Service Providers:</strong> Third-party services that help us operate our platform (e.g., Firebase, Google Cloud)</li>
-              <li><strong>AI Services:</strong> Google Gemini AI for processing your queries and providing coaching</li>
+              <li><strong>Service Providers:</strong> Third-party services that help us operate our platform (listed below)</li>
+              <li><strong>AI Services:</strong> Gemini on Google Cloud Vertex AI, only if you have consented to sending your records to the AI (see Section 2B)</li>
               <li><strong>Legal Requirements:</strong> When required by law or to protect our rights</li>
+            </ul>
+
+            <h3>Third-Party Services We Use</h3>
+            <ul>
+              <li><strong>Xserver VPS:</strong> Our servers that store your records (in Japan)</li>
+              <li><strong>Cloudflare R2:</strong> Storage for data backups</li>
+              <li><strong>Firebase Authentication (Google):</strong> Verifying sign-in (with a Google or Apple account). It is not used to store your records</li>
+              <li><strong>Google Cloud Vertex AI (Gemini):</strong> AI coach features. We send records only for users who have consented to sending them to the AI (see Section 2B)</li>
+              <li><strong>Sentry:</strong> App error reports (no screenshots of your screen are sent)</li>
+              <li><strong>Apple Push Notification service:</strong> Delivering notifications</li>
+              <li><strong>Apple In-App Purchase:</strong> Purchasing paid plans. Apple handles the payment, and payment details such as card numbers never reach us</li>
+              <li><strong>Garmin Connect and Apple Health:</strong> Importing data when you choose to connect them</li>
+              <li><strong>Web3Forms:</strong> Sending the contact form on our website</li>
             </ul>
           </section>
           
@@ -185,10 +252,18 @@ import Footer from '../../components/Footer.astro';
           </section>
           
           <section class="doc-section">
-            <h2>7. Data Retention</h2>
+            <h2>7. Data Storage and Retention</h2>
+            <p>
+              Your Run Diary records (runs, profile, body weight and other body records, and so on) are stored in
+              a database on servers we manage (an Xserver VPS in Japan). Photos and other files are stored on the
+              same servers. Nightly backups are stored in Cloudflare R2. We use Firebase Authentication (Google)
+              to verify sign-in, but not to store your records.
+            </p>
             <p>
               We retain your data for as long as your account is active or as needed to provide services.
-              You can request deletion of your account and associated data at any time.
+              You can delete your account in the app from the "その他" (Other) tab → "プロフィール設定" (Profile Settings) →
+              "アカウントを削除" (Delete Account), or request deletion of your account and associated data
+              by contacting us at any time.
             </p>
           </section>
           
@@ -204,8 +279,14 @@ import Footer from '../../components/Footer.astro';
             <h2>9. International Data Transfers</h2>
             <p>
               Your personal data may be transferred to and processed in countries outside your country of residence,
-              including Japan and the United States (where our service providers such as Google Cloud and Firebase operate).
+              including Japan and the United States. Your Run Diary records are stored on servers in Japan, but the
+              following are processed outside Japan, such as in the United States:
             </p>
+            <ul>
+              <li>What we send to the AI if you have consented: processed in a Google Cloud region in the United States (see Section 2B)</li>
+              <li>Error reports (Sentry): processed in the United States</li>
+              <li>Sign-in verification (Firebase Authentication) and backups (Cloudflare R2): may be processed outside Japan</li>
+            </ul>
             <p>
               For transfers from the EEA, we rely on:
             </p>
@@ -219,10 +300,11 @@ import Footer from '../../components/Footer.astro';
           <section class="doc-section">
             <h2>10. Automated Decision-Making and AI Processing</h2>
             <p>
-              Run Diary uses AI (Google Gemini) to provide personalized training recommendations. 
+              Run Diary uses AI (Gemini on Google Cloud Vertex AI) to provide personalized training recommendations.
               This constitutes automated processing of your data. However:
             </p>
             <ul>
+              <li>Your records are sent to the AI only if you have consented (see Section 2B)</li>
               <li>AI recommendations are <strong>suggestions only</strong> and do not constitute binding decisions</li>
               <li>You are free to follow or ignore any AI-generated advice</li>
               <li>No significant decisions affecting your legal rights are made solely by automated means</li>

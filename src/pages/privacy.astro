@@ -3,7 +3,7 @@ import Layout from '../layouts/Layout.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 
-const lastUpdated = '2026年1月9日';
+const lastUpdated = '2026年12月21日';
 ---
 
 <Layout 
@@ -50,7 +50,7 @@ const lastUpdated = '2026年1月9日';
               <h3>1.2 データ処理の法的根拠（GDPR対応）</h3>
               <p>欧州経済領域（EEA）にご在住の場合、以下の法的根拠に基づいてお客様の個人データを処理します：</p>
               <ul>
-                <li><strong>同意：</strong>データ処理に明示的に同意いただいた場合（例：Garmin Connectの連携）</li>
+                <li><strong>同意：</strong>データ処理に明示的に同意いただいた場合（例：Garmin Connectの連携、AI のコーチへの記録の送信）</li>
                 <li><strong>契約の履行：</strong>お客様がリクエストされたサービスを提供するため</li>
                 <li><strong>正当な利益：</strong>サービスの改善、セキュリティの確保、不正防止のため</li>
                 <li><strong>法的義務：</strong>適用法令を遵守するため</li>
@@ -66,7 +66,8 @@ const lastUpdated = '2026年1月9日';
                 <li>アカウント登録情報（メールアドレス、ユーザー名など）</li>
                 <li>プロフィール情報</li>
                 <li>お問い合わせ内容</li>
-                <li>本サービスに入力されたデータ（ランニング記録など）</li>
+                <li>本サービスに入力されたデータ（ランニング記録、メモ、体重、目標レースなど）</li>
+                <li>AI のコーチへの相談で書いた文章、AI に読ませる写真（食事・シューズ・スクリーンショット）</li>
               </ul>
               
               <h3>2.2 自動的に収集される情報</h3>
@@ -79,7 +80,7 @@ const lastUpdated = '2026年1月9日';
               
               <h3>2.3 第三者から取得する情報</h3>
               <ul>
-                <li>ソーシャルログイン（Google等）を通じた認証情報</li>
+                <li>Google または Apple のアカウントでログインしたときの認証情報（Firebase Authentication を通じて受け取ります）</li>
                 <li>連携サービス（Garmin Connect、Apple Health等）からのデータ</li>
               </ul>
             </section>
@@ -114,7 +115,7 @@ const lastUpdated = '2026年1月9日';
               
               <h3>2A.3 Garminデータの保管と保持</h3>
               <ul>
-                <li>GarminデータはFirebase上に安全に保管され、保存時に暗号化されます</li>
+                <li>Garminデータは、ほかの記録と同じく、当社が管理する日本国内のサーバーに保管します（「5. データの保管」参照）</li>
                 <li>サービス提供に必要なデータのみを保持します</li>
                 <li>過去のアクティビティデータはアカウントが有効な期間保持されます</li>
                 <li>いつでもすべてのGarminソースデータの削除をリクエストできます</li>
@@ -123,7 +124,7 @@ const lastUpdated = '2026年1月9日';
               <h3>2A.4 Garminデータの共有</h3>
               <ul>
                 <li>Garminデータは第三者に<strong>販売されることはありません</strong></li>
-                <li>Garminデータは、パーソナライズされたコーチング応答を生成するためにGoogle Gemini AIによってのみ処理されます</li>
+                <li>GarminデータをAI（Google Cloud の Vertex AI で動く Gemini）に送るのは、AI への送信に同意いただいた場合だけです。送ったデータは、コーチングの返答や提案を作るためにだけ使います（「2B. AI のコーチへの送信について」参照）</li>
                 <li>Garminデータは広告主やマーケティングプラットフォームと共有されません</li>
                 <li>集約された匿名統計は、サービス改善のために使用される場合があります</li>
               </ul>
@@ -139,7 +140,56 @@ const lastUpdated = '2026年1月9日';
                 <li><a href="mailto:hello@1cll.com">hello@1cll.com</a>にご連絡いただくことで、すべてのGarminソースデータの完全な削除をリクエストできます</li>
               </ul>
             </section>
-            
+
+            <section class="policy-section">
+              <h2>2B. AI のコーチへの送信について</h2>
+              <p>
+                Run Diary の相談・今日の提案・振り返りなどは、記録を AI の提供元に送って作っています。
+                AI に記録を送るのは、お客様が同意した場合だけです。AI の機能を初めて使うときに、
+                送るもの・送り先・止め方をアプリの画面でお知らせし、同意をいただいてから送ります。
+                同意しなくても、記録とグラフはそのまま使えます。
+              </p>
+
+              <h3>2B.1 送るもの</h3>
+              <ul>
+                <li>走った記録（距離・時間・ペース・心拍・ラップ）</li>
+                <li>きつさ・気分・調子、故障、体重、目標レース</li>
+                <li>AI のコーチへの相談で書いた文章</li>
+                <li>AI に読ませる写真（食事・シューズ・スクリーンショット）</li>
+                <li>記録に書いたメモ（「メモも送る」をオンにした場合だけ。最初はオフです）</li>
+              </ul>
+              <p>お名前とメールアドレスは送りません。</p>
+
+              <h3>2B.2 送り先</h3>
+              <p>
+                Google の Gemini（Google Cloud の Vertex AI）に送ります。
+                送った内容は、Google Cloud の米国のリージョンで処理されます。
+              </p>
+
+              <h3>2B.3 AI の学習には使われません</h3>
+              <p>
+                送った内容が Google の AI の学習に使われることはありません。
+                Google Cloud のサービス固有の規約（Service Specific Terms）で、Google は当社の事前の許可や指示なしに、
+                当社が送ったデータを AI モデルの学習や調整に使わないと定められています。
+              </p>
+
+              <h3>2B.4 止め方</h3>
+              <p>
+                アプリの「その他」タブ →「プロフィール設定」→「プライバシー設定」で「AI に送る」をオフにすると、
+                AI への送信が止まります。止めても、記録とグラフはそのまま使えます。
+                「メモも送る」も同じ画面で、いつでも切り替えられます。
+              </p>
+              <p>
+                オフにしても、それまでに AI が作った相談の返事や振り返りなどは、アプリの中から消えません。
+              </p>
+
+              <h3>2B.5 同意の記録</h3>
+              <p>
+                同意した日時、どの版の説明に同意したか、「メモも送る」の選択を、当社のサーバーに記録します。
+                「AI に送る」をオフにしても、同意した日時の記録は残ります。アカウントを削除すると、この記録も消えます。
+              </p>
+            </section>
+
             <section class="policy-section">
               <h2>3. 情報の利用目的</h2>
               <p>収集した情報は、以下の目的で利用します：</p>
@@ -147,7 +197,7 @@ const lastUpdated = '2026年1月9日';
                 <li>本サービスの提供・運営</li>
                 <li>ユーザーサポートの提供</li>
                 <li>サービスの改善・新機能の開発</li>
-                <li>AIによるパーソナライズされたアドバイスの提供</li>
+                <li>AIによるパーソナライズされたアドバイスの提供（AI への送信に同意いただいた場合）</li>
                 <li>利用状況の分析・統計</li>
                 <li>セキュリティの確保・不正利用の防止</li>
                 <li>法令上の義務の履行</li>
@@ -168,18 +218,30 @@ const lastUpdated = '2026年1月9日';
               
               <h3>利用している第三者サービス</h3>
               <ul>
-                <li><strong>Firebase（Google）</strong>：認証・データベース・ホスティング</li>
-                <li><strong>Google Gemini AI</strong>：AIコーチ機能の提供</li>
-                <li><strong>Google Analytics</strong>：アクセス解析</li>
+                <li><strong>Xserver VPS</strong>：記録を保管する当社のサーバー（日本国内）</li>
+                <li><strong>Cloudflare R2</strong>：データのバックアップの保管</li>
+                <li><strong>Firebase Authentication（Google）</strong>：Google または Apple のアカウントでのログインの確認。記録の保管には使っていません</li>
+                <li><strong>Google Cloud Vertex AI（Gemini）</strong>：AI のコーチの機能。AI への送信に同意いただいた方の記録だけを送ります（「2B」参照）</li>
+                <li><strong>Sentry</strong>：アプリで起きたエラーの報告。画面のスクリーンショットは送りません</li>
+                <li><strong>Apple Push Notification service</strong>：通知の配信</li>
+                <li><strong>Apple の App 内課金</strong>：有料プランの購入。お支払いの手続きは Apple が行い、カード番号などの支払いの情報は当社に届きません</li>
+                <li><strong>Garmin Connect・Apple ヘルスケア</strong>：お客様が連携を選んだ場合のデータの取り込み</li>
+                <li><strong>Web3Forms</strong>：当社サイトのお問い合わせフォームの送信</li>
               </ul>
             </section>
             
             <section class="policy-section">
               <h2>5. データの保管</h2>
               <p>
-                お客様のデータは、Google Cloud Platform上のサーバーに保管されます。
+                Run Diary の記録（ランの記録、プロフィール、体重などの体の記録など）は、
+                当社が管理するサーバー（Xserver の VPS、日本国内）のデータベースに保管します。
+                写真などのファイルも同じサーバーに保管します。毎晩のバックアップは Cloudflare R2 に保管します。
+                ログインの確認には Firebase Authentication（Google）を使っていますが、記録の保管には使っていません。
+              </p>
+              <p>
                 データの保管期間は、アカウントが有効な期間、または法令で定められた期間となります。
-                アカウント削除をご希望の場合は、お問い合わせフォームよりご連絡ください。
+                アカウントは、アプリの「その他」タブ →「プロフィール設定」→「アカウントを削除」から削除できます。
+                お問い合わせフォームからご連絡いただくこともできます。
               </p>
             </section>
             
@@ -249,9 +311,14 @@ const lastUpdated = '2026年1月9日';
               <h2>11. 国際データ転送</h2>
               <p>
                 お客様の個人データは、お住まいの国以外の国（日本および米国を含む）に
-                転送・処理される場合があります。これは、当社のサービスプロバイダー
-                （Google Cloud、Firebase等）が運営されている地域を含みます。
+                転送・処理される場合があります。Run Diary の記録は日本国内のサーバーに保管しますが、
+                次のものは米国など日本以外の国で処理されます。
               </p>
+              <ul>
+                <li>AI への送信に同意いただいた場合に送る内容：Google Cloud の米国のリージョンで処理されます（「2B」参照）</li>
+                <li>エラーの報告（Sentry）：米国で処理されます</li>
+                <li>ログインの確認に使う Firebase Authentication と、バックアップを置く Cloudflare R2：日本以外の国で処理される場合があります</li>
+              </ul>
               <p>EEAからのデータ転送については、以下に基づいています：</p>
               <ul>
                 <li>欧州委員会による十分性認定（例：日本）</li>
@@ -264,9 +331,10 @@ const lastUpdated = '2026年1月9日';
               <h2>12. 自動意思決定およびAI処理</h2>
               <p>
                 Run Diaryは、パーソナライズされたトレーニング推奨を提供するために
-                AI（Google Gemini）を使用しています。これはお客様のデータの自動処理に該当しますが：
+                AI（Google Cloud の Vertex AI で動く Gemini）を使用しています。これはお客様のデータの自動処理に該当しますが：
               </p>
               <ul>
+                <li>AI に記録を送るのは、AI への送信に同意いただいた場合だけです（「2B」参照）</li>
                 <li>AIの推奨は<strong>提案のみ</strong>であり、拘束力のある決定ではありません</li>
                 <li>AIが生成したアドバイスに従うか無視するかはお客様の自由です</li>
                 <li>法的権利に影響する重要な決定が自動化手段のみで行われることはありません</li>
