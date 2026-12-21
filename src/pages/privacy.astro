@@ -227,9 +227,8 @@ const lastUpdated = '2026年12月21日';
                 <li><strong>Firebase（Google）</strong>：次の用途に使っています
                   <ul>
                     <li>Firebase Authentication：Google または Apple のアカウントでのログインの確認</li>
-                    <li>Cloud Firestore：一部の記録（アプリで計測したラン、Apple ヘルスケアから取り込んだラン）と、通知を届けるための端末のトークンの保存</li>
-                    <li>Firebase Cloud Messaging：通知を届けるための端末の登録</li>
-                    <li>Firebase Storage：計測を終えたときに付けた写真の保存</li>
+                    <li>Cloud Firestore：以前のバージョンのアプリが保存した記録のコピー（「5. データの保管」参照）</li>
+                    <li>Firebase Storage：フィードに投稿した写真の保存</li>
                   </ul>
                 </li>
                 <li><strong>Google Cloud Vertex AI（Gemini）</strong>：AI のコーチの機能。AI への送信に同意いただいた方の記録だけを送ります（「2B」参照）</li>
@@ -246,11 +245,13 @@ const lastUpdated = '2026年12月21日';
               <p>
                 Run Diary の記録（ランの記録、プロフィール、体重などの体の記録など）は、
                 当社が管理するサーバー（Xserver の VPS、日本国内）のデータベースに保管します。
-                写真などのファイルも同じサーバーに保管します。毎晩のバックアップは Cloudflare R2 に保管します。
+                記録に付けた写真などのファイルも同じサーバーに保管します。フィードに投稿した写真は、Google の Firebase Storage に保存します。
+                毎晩のバックアップは Cloudflare R2 に保管します。
               </p>
               <p>
-                加えて、一部の記録（アプリで計測したラン、Apple ヘルスケアから取り込んだラン）と、通知を届けるための端末のトークンは、
-                Google の Firebase（Cloud Firestore）にも保存されます。計測を終えたときに付けた写真は、Firebase Storage に保存されることがあります。
+                以前のバージョンのアプリは、一部の記録（アプリで計測したラン、Apple ヘルスケアから取り込んだラン）と、通知を届けるための端末のトークンを、
+                Google の Firebase（Cloud Firestore）にも保存していました。今のバージョンは保存しません。
+                保存済みのものは、アカウントを削除すると、ほかのデータと一緒に消します。
                 ログインの確認には Firebase Authentication を使っています。
               </p>
               <p>
@@ -332,7 +333,7 @@ const lastUpdated = '2026年12月21日';
               <ul>
                 <li>AI への送信に同意いただいた場合に送る内容：Google Cloud の米国のリージョンで処理されます（「2B」参照）</li>
                 <li>エラーの報告（Sentry）：米国で処理されます</li>
-                <li>Firebase に保存する一部の記録・通知を届けるための端末のトークン・写真と、ログインの確認：日本以外の国で保管・処理される場合があります</li>
+                <li>ログインの確認、フィードに投稿した写真、以前のバージョンのアプリが Firebase に保存した記録のコピー：日本以外の国で保管・処理される場合があります</li>
                 <li>バックアップを置く Cloudflare R2：日本以外の国で保管される場合があります</li>
               </ul>
               <p>EEAからのデータ転送については、以下に基づいています：</p>

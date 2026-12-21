@@ -219,9 +219,8 @@ const lastUpdated = 'December 21, 2026';
               <li><strong>Firebase (Google):</strong> Used for the following
                 <ul>
                   <li>Firebase Authentication: Verifying sign-in with a Google or Apple account</li>
-                  <li>Cloud Firestore: Storing some of your records (runs tracked in the app and runs imported from Apple Health) and device tokens for notifications</li>
-                  <li>Firebase Cloud Messaging: Registering your device for notifications</li>
-                  <li>Firebase Storage: Storing photos you add when you finish tracking a run</li>
+                  <li>Cloud Firestore: Copies of records saved by earlier versions of the app (see Section 7)</li>
+                  <li>Firebase Storage: Storing photos you post to the feed</li>
                 </ul>
               </li>
               <li><strong>Google Cloud Vertex AI (Gemini):</strong> AI coach features. We send records only for users who have consented to sending them to the AI (see Section 2B)</li>
@@ -267,13 +266,15 @@ const lastUpdated = 'December 21, 2026';
             <h2>7. Data Storage and Retention</h2>
             <p>
               Your Run Diary records (runs, profile, body weight and other body records, and so on) are stored in
-              a database on servers we manage (an Xserver VPS in Japan). Photos and other files are stored on the
-              same servers. Nightly backups are stored in Cloudflare R2.
+              a database on servers we manage (an Xserver VPS in Japan). Photos you add to your records and other files
+              are stored on the same servers. Photos you post to the feed are stored in Google's Firebase Storage.
+              Nightly backups are stored in Cloudflare R2.
             </p>
             <p>
-              In addition, some of your records (runs tracked in the app and runs imported from Apple Health) and device
-              tokens for notifications are also stored in Google's Firebase (Cloud Firestore). Photos you add when you
-              finish tracking a run may be stored in Firebase Storage. We use Firebase Authentication to verify sign-in.
+              Earlier versions of the app also saved some of your records (runs tracked in the app and runs imported from
+              Apple Health) and device tokens for notifications in Google's Firebase (Cloud Firestore). The current version
+              no longer does. Anything already saved there is deleted together with your other data when you delete your
+              account. We use Firebase Authentication to verify sign-in.
             </p>
             <p>
               We retain your data for as long as your account is active or as needed to provide services.
@@ -301,7 +302,7 @@ const lastUpdated = 'December 21, 2026';
             <ul>
               <li>What we send to the AI if you have consented: processed in a Google Cloud region in the United States (see Section 2B)</li>
               <li>Error reports (Sentry): processed in the United States</li>
-              <li>Firebase (sign-in verification, storage of some records and notification device tokens, and photo storage): may be stored or processed outside Japan</li>
+              <li>Firebase (sign-in verification, photos you post to the feed, and copies of records saved by earlier versions of the app): may be stored or processed outside Japan</li>
               <li>Backups in Cloudflare R2: may be stored outside Japan</li>
             </ul>
             <p>
