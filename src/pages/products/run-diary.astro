@@ -54,12 +54,6 @@ const useCases = [
   },
 ];
 
-const techStack = [
-  { name: 'Swift / SwiftUI', description: 'iPhone アプリ' },
-  { name: 'Node.js / PostgreSQL', description: '日本国内の自社管理サーバーとデータベース' },
-  { name: 'Firebase Authentication', description: 'ログインの確認' },
-  { name: 'Google Gemini（Vertex AI）', description: 'AI コーチの機能' },
-];
 
 const garminFeatures = [
   {
@@ -281,26 +275,6 @@ const garminFeatures = [
           </div>
         </div>
         
-        <div class="garmin-benefits">
-          <h3>Garminエコシステムへのメリット</h3>
-          <div class="benefits-grid">
-            <div class="benefit-card">
-              <div class="benefit-icon">🔗</div>
-              <h4>デバイス価値の向上</h4>
-              <p>Garmin で記録したデータを、次の練習を決める材料として使えます。</p>
-            </div>
-            <div class="benefit-card">
-              <div class="benefit-icon">📊</div>
-              <h4>データ活用の促進</h4>
-              <p>走った記録だけでなく、睡眠や心拍変動も、練習の提案の材料にします。</p>
-            </div>
-            <div class="benefit-card">
-              <div class="benefit-icon">🎯</div>
-              <h4>毎日のきっかけづくり</h4>
-              <p>今日の提案や振り返りが、Garmin での記録を続けるきっかけになることを目指しています。</p>
-            </div>
-          </div>
-        </div>
       </div>
     </section>
     
@@ -338,24 +312,6 @@ const garminFeatures = [
       </div>
     </section>
     
-    <!-- Tech Stack -->
-    <section class="section tech">
-      <div class="container">
-        <div class="section-title">
-          <h2>技術スタック</h2>
-          <p>Run Diary を動かしている技術</p>
-        </div>
-        
-        <div class="tech-grid">
-          {techStack.map(tech => (
-            <div class="tech-card">
-              <h4>{tech.name}</h4>
-              <p>{tech.description}</p>
-            </div>
-          ))}
-        </div>
-      </div>
-    </section>
     
     <!-- CTA -->
     <section class="section cta">
@@ -706,35 +662,10 @@ const garminFeatures = [
   }
   
   /* Tech */
-  .tech {
-    background-color: var(--color-bg-alt);
-  }
   
-  .tech-grid {
-    display: flex;
-    justify-content: center;
-    gap: 2rem;
-    flex-wrap: wrap;
-  }
   
-  .tech-card {
-    background-color: var(--color-bg);
-    border: 1px solid var(--color-border);
-    border-radius: var(--radius-md);
-    padding: 1.5rem 2rem;
-    text-align: center;
-    min-width: 200px;
-  }
   
-  .tech-card h4 {
-    color: var(--color-primary);
-    margin-bottom: 0.5rem;
-  }
   
-  .tech-card p {
-    color: var(--color-text-light);
-    font-size: 0.875rem;
-  }
   
   /* CTA */
   .cta {
@@ -886,43 +817,11 @@ const garminFeatures = [
   
   
   
-  .garmin-benefits h3 {
-    text-align: center;
-    font-size: 1.5rem;
-    margin-bottom: 2rem;
-    color: white;
-  }
   
-  .benefits-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 2rem;
-  }
   
-  .benefit-card {
-    background: rgba(255, 255, 255, 0.08);
-    border: 1px solid rgba(255, 255, 255, 0.15);
-    border-radius: var(--radius-lg);
-    padding: 2rem;
-    text-align: center;
-  }
   
-  .benefit-icon {
-    font-size: 2.5rem;
-    margin-bottom: 1rem;
-  }
   
-  .benefit-card h4 {
-    font-size: 1.125rem;
-    margin-bottom: 0.75rem;
-    color: #60a5fa;
-  }
   
-  .benefit-card p {
-    color: rgba(255, 255, 255, 0.8);
-    line-height: 1.7;
-    font-size: 0.9375rem;
-  }
   
   @media (max-width: 768px) {
     .garmin-features-grid {
@@ -933,9 +832,6 @@ const garminFeatures = [
       grid-template-columns: repeat(2, 1fr);
     }
     
-    .benefits-grid {
-      grid-template-columns: 1fr;
-    }
     
     
     .garmin-data-section {

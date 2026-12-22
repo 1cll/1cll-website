@@ -68,86 +68,6 @@ const features = [
           <p>Apps and services we've developed</p>
         </div>
 
-        <div class="product-card ados-card">
-          <div class="product-content">
-            <span class="product-badge ados-badge">AI DevOps Platform</span>
-            <h3 class="product-title">ADOS</h3>
-            <p class="product-subtitle">AI DevOps as a Service</p>
-            <p class="product-description">
-              AI coding agents automatically process GitHub Issues and orchestrate
-              the entire workflow up to creating Pull Requests. A development operations
-              platform that centrally manages everything from multi-repository monitoring
-              to AI execution.
-            </p>
-
-            <div class="product-features">
-              <div class="mini-feature">
-                <span class="mini-feature-icon">🔄</span>
-                <div>
-                  <strong>Multi-Repository</strong>
-                  <p>Monitor multiple repos from a single process</p>
-                </div>
-              </div>
-              <div class="mini-feature">
-                <span class="mini-feature-icon">🤖</span>
-                <div>
-                  <strong>Multi-AI Agent</strong>
-                  <p>Auto-switch between Copilot / Claude / Codex</p>
-                </div>
-              </div>
-              <div class="mini-feature">
-                <span class="mini-feature-icon">📅</span>
-                <div>
-                  <strong>Scheduled Tasks</strong>
-                  <p>Automate recurring tasks with cron</p>
-                </div>
-              </div>
-              <div class="mini-feature">
-                <span class="mini-feature-icon">🔍</span>
-                <div>
-                  <strong>SRE Agent</strong>
-                  <p>Cloud log monitoring & auto-repair</p>
-                </div>
-              </div>
-            </div>
-
-            <div class="product-buttons">
-              <a href="/en/products/ados" class="btn btn-primary">
-                Learn More
-              </a>
-              <a href="https://ados.dev" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">
-                ados.dev →
-              </a>
-            </div>
-          </div>
-
-          <div class="product-visual">
-            <div class="terminal-preview">
-              <div class="terminal-preview-header">
-                <div class="terminal-preview-dots">
-                  <span class="tdot red"></span>
-                  <span class="tdot yellow"></span>
-                  <span class="tdot green"></span>
-                </div>
-                <span class="terminal-preview-title">ados</span>
-              </div>
-              <div class="terminal-preview-body">
-                <div class="tline"><span class="tprompt">$</span> ados start --config ados.yaml</div>
-                <div class="tline"><span class="ttime">09:00:01</span> <span class="tinfo">INFO</span> Watching 5 repositories...</div>
-                <div class="tline"><span class="ttime">09:00:15</span> <span class="tinfo">INFO</span> Issue #42 detected in myapp</div>
-                <div class="tline"><span class="ttime">09:00:16</span> <span class="tagent">AGENT</span> Claude Code processing...</div>
-                <div class="tline"><span class="ttime">09:02:33</span> <span class="tagent">AGENT</span> Running tests...</div>
-                <div class="tline"><span class="ttime">09:03:10</span> <span class="tinfo">INFO</span> All 47 tests passed</div>
-                <div class="tline"><span class="ttime">09:03:42</span> <span class="tok">OK</span> PR #43 created successfully</div>
-                <div class="tline"><span class="ttime">09:05:01</span> <span class="tinfo">INFO</span> Issue #44 detected in api-srv</div>
-                <div class="tline"><span class="ttime">09:05:02</span> <span class="tagent">AGENT</span> Copilot processing...</div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="product-spacer"></div>
-
         <div class="product-card">
           <div class="product-content">
             <span class="product-badge">Running App</span>
@@ -194,7 +114,6 @@ const features = [
             <p class="product-description">
               A comprehensive platform covering everything from route planning to GPS tracking,
               emergency SOS, mountain weather, fitness management, and AI analysis.
-              Built as a reliable PWA with 130+ modules and 333 tests.
             </p>
 
             <div class="product-features">
@@ -290,11 +209,6 @@ const features = [
             <h3>JAC Member Card App</h3>
             <p class="client-org">Japanese Alpine Club</p>
             <p class="client-desc">Digital membership card with QR code authentication and member benefit search for the Japanese Alpine Club.</p>
-            <div class="client-tech">
-              <span>Next.js</span>
-              <span>Firebase</span>
-              <span>Tailwind CSS</span>
-            </div>
           </div>
 
           <div class="client-card">
@@ -302,11 +216,6 @@ const features = [
             <h3>JAC Youth Club Manager</h3>
             <p class="client-org">JAC Youth Club</p>
             <p class="client-desc">Membership approval workflow with Google Group integration for the Japanese Alpine Club Youth Club.</p>
-            <div class="client-tech">
-              <span>Next.js</span>
-              <span>Firebase</span>
-              <span>Google API</span>
-            </div>
           </div>
 
           <div class="client-card">
@@ -314,10 +223,6 @@ const features = [
             <h3>Tax Filing Manager</h3>
             <p class="client-org">Freelancers</p>
             <p class="client-desc">Tax return data management and expense automation with GitHub Issue-based task tracking.</p>
-            <div class="client-tech">
-              <span>GitHub API</span>
-              <span>Automation</span>
-            </div>
           </div>
         </div>
       </div>
@@ -486,85 +391,19 @@ const features = [
     flex-wrap: wrap;
   }
 
-  /* ADOS Badge */
-  .ados-badge {
-    background: linear-gradient(135deg, var(--color-primary), #8B5CF6);
-  }
 
-  /* Terminal Preview (ADOS) */
-  .terminal-preview {
-    width: 100%;
-    max-width: 420px;
-    background: #1e1e2e;
-    border-radius: var(--radius-lg);
-    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25), 0 0 40px rgba(139, 92, 246, 0.15);
-    overflow: hidden;
-    border: 1px solid rgba(139, 92, 246, 0.2);
-  }
 
-  .terminal-preview-header {
-    padding: 0.6rem 0.75rem;
-    background: #181825;
-    display: flex;
-    align-items: center;
-    gap: 0.75rem;
-  }
 
-  .terminal-preview-dots {
-    display: flex;
-    gap: 0.4rem;
-  }
 
-  .terminal-preview-title {
-    color: #6c7086;
-    font-size: 0.7rem;
-    font-weight: 500;
-  }
 
-  .tdot {
-    width: 10px;
-    height: 10px;
-    border-radius: 50%;
-  }
 
-  .tdot.red { background: #f38ba8; }
-  .tdot.yellow { background: #f9e2af; }
-  .tdot.green { background: #a6e3a1; }
 
-  .terminal-preview-body {
-    padding: 1rem;
-    font-family: 'SF Mono', 'Fira Code', monospace;
-    font-size: 0.72rem;
-    line-height: 1.8;
-  }
 
-  .tline {
-    color: #bac2de;
-  }
 
-  .tprompt {
-    color: #a6e3a1;
-    font-weight: 700;
-  }
 
-  .ttime {
-    color: #6c7086;
-  }
 
-  .tinfo {
-    color: #89b4fa;
-    font-weight: 600;
-  }
 
-  .tagent {
-    color: #cba6f7;
-    font-weight: 600;
-  }
 
-  .tok {
-    color: #a6e3a1;
-    font-weight: 600;
-  }
 
   /* Phone Mockup */
   .product-visual {
@@ -772,21 +611,7 @@ const features = [
     margin-bottom: 1rem;
   }
 
-  .client-tech {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.5rem;
-  }
 
-  .client-tech span {
-    display: inline-block;
-    padding: 0.2rem 0.6rem;
-    background-color: var(--color-bg-dark);
-    border-radius: var(--radius-sm);
-    font-size: 0.75rem;
-    color: var(--color-text-light);
-    font-weight: 500;
-  }
 
   @media (max-width: 768px) {
     .client-grid {

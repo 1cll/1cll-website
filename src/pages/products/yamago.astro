@@ -46,35 +46,12 @@ const features = [
   },
 ];
 
-const highlights = [
-  {
-    value: '130+',
-    label: 'モジュール',
-    description: 'PWAとして構築された大規模アプリケーション',
-  },
-  {
-    value: '333',
-    label: 'テスト',
-    description: '品質を保証する包括的なテストスイート',
-  },
-  {
-    value: '8',
-    label: '機能カテゴリ',
-    description: '登山のあらゆるシーンをカバー',
-  },
-];
 
-const techStack = [
-  { name: 'PWA', description: 'プログレッシブWebアプリ' },
-  { name: 'Firebase', description: 'バックエンド・認証・データベース' },
-  { name: 'AI/ML', description: 'ルート推薦・リスク評価・疲労予測' },
-  { name: 'iOS / Android', description: 'ネイティブアプリ開発予定' },
-];
 ---
 
 <Layout
   title="YAMAGO - 山へ行く人のためのアプリ"
-  description="YAMAGO（ヤマゴ）は、ルート計画、GPS追跡、緊急SOS、山岳気象、AI分析など130以上のモジュールを搭載した総合登山プラットフォームです。山登りをもっと楽しく、もっと安全に。"
+  description="YAMAGO（ヤマゴ）は、ルート計画、GPS追跡、緊急SOS、山岳気象、AI分析などを備えた総合登山アプリです。山登りをもっと楽しく、もっと安全に。"
 >
   <Header currentPath="/products/yamago" />
 
@@ -90,8 +67,7 @@ const techStack = [
             <p class="subtitle">山登りをもっと楽しく、もっと安全に</p>
             <p class="description">
               ルート計画からGPS追跡、緊急SOS、山岳気象、フィットネス管理、AI分析まで、
-              登山のすべてをカバーする総合プラットフォーム。130以上のモジュールと
-              333のテストで構築された、信頼性の高いPWAアプリです。
+              登山のすべてをカバーするアプリです。
             </p>
             <div class="hero-buttons">
               <a href="#features" class="btn btn-primary">
@@ -148,20 +124,6 @@ const techStack = [
       </div>
     </section>
 
-    <!-- Highlights -->
-    <section class="section highlights">
-      <div class="container">
-        <div class="highlights-grid">
-          {highlights.map(item => (
-            <div class="highlight-card">
-              <div class="highlight-value">{item.value}</div>
-              <div class="highlight-label">{item.label}</div>
-              <p>{item.description}</p>
-            </div>
-          ))}
-        </div>
-      </div>
-    </section>
 
     <!-- Features -->
     <section id="features" class="section features">
@@ -183,66 +145,7 @@ const techStack = [
       </div>
     </section>
 
-    <!-- Tech Stack -->
-    <section class="section tech">
-      <div class="container">
-        <div class="section-title">
-          <h2>技術スタック</h2>
-          <p>信頼性の高いアーキテクチャ</p>
-        </div>
 
-        <div class="tech-grid">
-          {techStack.map(tech => (
-            <div class="tech-card">
-              <h4>{tech.name}</h4>
-              <p>{tech.description}</p>
-            </div>
-          ))}
-        </div>
-      </div>
-    </section>
-
-    <!-- Architecture -->
-    <section class="section architecture">
-      <div class="container">
-        <div class="section-title">
-          <h2>アーキテクチャ</h2>
-          <p>130以上のモジュールで構成されたPWAプラットフォーム</p>
-        </div>
-
-        <div class="arch-diagram">
-          <div class="arch-box main">
-            <div class="arch-title">YAMAGO (PWA)</div>
-            <div class="arch-children">
-              <div class="arch-box">
-                <div class="arch-title">フロントエンド</div>
-                <div class="arch-items">
-                  <span>ルート計画</span>
-                  <span>3Dマップ</span>
-                  <span>オフライン対応</span>
-                </div>
-              </div>
-              <div class="arch-box">
-                <div class="arch-title">AI/ML エンジン</div>
-                <div class="arch-items">
-                  <span>ルート推薦</span>
-                  <span>疲労予測</span>
-                  <span>リスク評価</span>
-                </div>
-              </div>
-              <div class="arch-box">
-                <div class="arch-title">バックエンド</div>
-                <div class="arch-items">
-                  <span>Firebase</span>
-                  <span>GPS処理</span>
-                  <span>気象データ</span>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
 
     <!-- CTA -->
     <section class="section cta">
@@ -489,56 +392,14 @@ const techStack = [
   }
 
   /* Highlights */
-  .highlights {
-    background-color: var(--color-bg);
-  }
 
-  .highlights-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 2rem;
-  }
 
-  .highlight-card {
-    text-align: center;
-    padding: 2rem;
-    background-color: var(--color-bg-alt);
-    border: 1px solid var(--color-border);
-    border-radius: var(--radius-lg);
-    transition: transform var(--transition-normal), box-shadow var(--transition-normal);
-  }
 
-  .highlight-card:hover {
-    transform: translateY(-4px);
-    box-shadow: var(--shadow-lg);
-  }
 
-  .highlight-value {
-    font-size: 3rem;
-    font-weight: 800;
-    background: linear-gradient(135deg, #16a34a, #ca8a04);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
-    margin-bottom: 0.25rem;
-  }
 
-  .highlight-label {
-    font-size: 1.1rem;
-    font-weight: 600;
-    margin-bottom: 0.5rem;
-  }
 
-  .highlight-card p {
-    color: var(--color-text-light);
-    font-size: 0.875rem;
-    line-height: 1.6;
-  }
 
   @media (max-width: 768px) {
-    .highlights-grid {
-      grid-template-columns: 1fr;
-    }
   }
 
   /* Features */
@@ -594,97 +455,23 @@ const techStack = [
   }
 
   /* Tech */
-  .tech {
-    background-color: var(--color-bg);
-  }
 
-  .tech-grid {
-    display: flex;
-    justify-content: center;
-    gap: 2rem;
-    flex-wrap: wrap;
-  }
 
-  .tech-card {
-    background-color: var(--color-bg-alt);
-    border: 1px solid var(--color-border);
-    border-radius: var(--radius-md);
-    padding: 1.5rem 2rem;
-    text-align: center;
-    min-width: 200px;
-  }
 
-  .tech-card h4 {
-    color: #16a34a;
-    margin-bottom: 0.5rem;
-  }
 
-  .tech-card p {
-    color: var(--color-text-light);
-    font-size: 0.875rem;
-  }
 
   /* Architecture */
-  .architecture {
-    background: linear-gradient(180deg, #1a2e1a 0%, #0f1f0f 100%);
-    color: white;
-  }
 
-  .architecture .section-title h2 {
-    color: white;
-  }
 
-  .architecture .section-title p {
-    color: rgba(255, 255, 255, 0.8);
-  }
 
-  .arch-diagram {
-    max-width: 800px;
-    margin: 0 auto;
-  }
 
-  .arch-box {
-    background: rgba(255, 255, 255, 0.08);
-    border: 1px solid rgba(255, 255, 255, 0.15);
-    border-radius: var(--radius-lg);
-    padding: 1.5rem;
-  }
 
-  .arch-box.main {
-    padding: 2rem;
-  }
 
-  .arch-title {
-    font-weight: 700;
-    font-size: 1.1rem;
-    margin-bottom: 1rem;
-    color: #4ade80;
-  }
 
-  .arch-children {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 1.5rem;
-  }
 
-  .arch-items {
-    display: flex;
-    flex-direction: column;
-    gap: 0.5rem;
-  }
 
-  .arch-items span {
-    background: rgba(255, 255, 255, 0.1);
-    padding: 0.4rem 0.75rem;
-    border-radius: var(--radius-sm);
-    font-size: 0.85rem;
-    color: rgba(255, 255, 255, 0.9);
-  }
 
   @media (max-width: 768px) {
-    .arch-children {
-      grid-template-columns: 1fr;
-    }
   }
 
   /* CTA */
