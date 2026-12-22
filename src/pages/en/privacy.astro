@@ -3,7 +3,7 @@ import Layout from '../../layouts/Layout.astro';
 import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
 
-const lastUpdated = 'December 21, 2026';
+const lastUpdated = 'December 22, 2026';
 ---
 
 <Layout 
@@ -24,14 +24,27 @@ const lastUpdated = 'December 21, 2026';
     <section class="section content">
       <div class="container">
         <div class="document">
+          <section class="doc-section summary">
+            <h2>Summary</h2>
+            <p>The main points for people who use Run Diary. The section with the details is shown in parentheses.</p>
+            <ul>
+              <li>Your records are stored on servers we manage in Japan (5)</li>
+              <li>We send records to the AI only for people who have agreed to it in the app. You can stop at any time (2B)</li>
+              <li>What we send is not used to train Google's AI models (2B.4)</li>
+              <li>We import Garmin and Apple Health data only if you connect them. We do not use that data for advertising or sell it (2A, 2C)</li>
+              <li>We remove the location, time, and device model from photos you add to your records before we save them (5.2)</li>
+              <li>You can delete your account in the app. Your data is deleted after 30 days, and you can cancel until then (5.4)</li>
+            </ul>
+          </section>
+
           <section class="doc-section">
             <h2>1. Introduction</h2>
             <p>
-              Creative Life Labo ("we," "our," or "us") is committed to protecting your privacy.
-              This Privacy Policy explains how we collect, use, disclose, and safeguard your information
-              when you use our services, including the Run Diary application.
+              This policy explains how Creative Life Labo ("we," "our," or "us") handles your personal information in our
+              services. It mainly covers Run Diary, our running log app. The app's screens are in Japanese, so we show the
+              Japanese screen names with an English translation.
             </p>
-            
+
             <h3>1.1 Data Controller</h3>
             <p>
               Creative Life Labo is the data controller responsible for your personal data.
@@ -41,316 +54,414 @@ const lastUpdated = 'December 21, 2026';
               <li>Email: <a href="mailto:hello@1cll.com">hello@1cll.com</a></li>
               <li>Website: <a href="https://www.1cll.com">https://www.1cll.com</a></li>
             </ul>
-            
+
             <h3>1.2 Legal Basis for Processing (GDPR)</h3>
-            <p>If you are located in the European Economic Area (EEA), we process your personal data based on the following legal grounds:</p>
+            <p>If you live in the European Economic Area (EEA), we process your personal data on the following grounds:</p>
             <ul>
-              <li><strong>Consent:</strong> When you explicitly consent to data processing (e.g., connecting Garmin Connect, sending your records to the AI coach)</li>
-              <li><strong>Contract Performance:</strong> To provide the services you have requested</li>
-              <li><strong>Legitimate Interests:</strong> To improve our services, ensure security, and prevent fraud</li>
-              <li><strong>Legal Obligations:</strong> To comply with applicable laws and regulations</li>
+              <li><strong>Consent:</strong> When you have clearly agreed (e.g., sending your records to the AI coach, connecting Garmin Connect or Apple Health)</li>
+              <li><strong>Contract performance:</strong> To provide the services you have asked for</li>
+              <li><strong>Legitimate interests:</strong> To improve our services, keep them secure, and prevent fraud</li>
+              <li><strong>Legal obligations:</strong> To comply with the law</li>
             </ul>
           </section>
-          
+
           <section class="doc-section">
             <h2>2. Information We Collect</h2>
-            <h3>2.1 Information You Provide</h3>
+
+            <h3>2.1 What You Enter or Register</h3>
             <ul>
-              <li>Account information (email address, name)</li>
-              <li>Profile information. Your display name is visible to other users in the feed, teams, and rankings</li>
-              <li>Running and fitness data you enter or upload (including notes, body weight, and goal races)</li>
-              <li>Screenshots you upload for automatic data extraction</li>
-              <li>What you write to the AI coach, and photos you ask the AI to read (meals, shoes, screenshots)</li>
-              <li>GPS tracks recorded when you track a run in the app, and routes you save</li>
-              <li>Team messages, feed comments, follows, and requests to human coaches. These are visible to the other party or to other users</li>
-              <li>Contact form submissions</li>
+              <li><strong>Account and profile:</strong> email address, display name, level, weekly goals, goal race, and the days and time of day you can run</li>
+              <li><strong>Your runs:</strong> distance, time, pace, heart rate, laps, effort, mood and condition, notes, photos, and the shoes you wore</li>
+              <li><strong>Where you ran:</strong> GPS tracks recorded when you track a run in the app, routes you save, and locations in FIT files you import</li>
+              <li><strong>Your body:</strong> injuries, body weight, body fat percentage and similar values, meals, and hydration</li>
+              <li><strong>Your exchanges with the AI coach:</strong> what you write in the chat, photos you ask the AI to read (meals, shoes, screenshots) and the text you add to them, and your ratings of and comments on the morning recommendation</li>
+              <li><strong>Your exchanges with other users:</strong> feed posts, team messages, comments, follows, and requests to human coaches. These are visible, with your display name, to the other party or to the audience you choose. The current version of the app no longer has a way into these screens, except for posting to the feed</li>
+              <li><strong>What you write when you contact us</strong></li>
             </ul>
-            
-            <h3>2.2 Automatically Collected Information</h3>
+
+            <h3>2.2 What Is Collected Automatically</h3>
             <ul>
-              <li>Device information (device type, operating system)</li>
-              <li>Usage data (features used, time spent)</li>
-              <li>Log data (IP address, browser type)</li>
-              <li>Device tokens used to deliver notifications</li>
+              <li><strong>Records of requests to our servers:</strong> IP address, date and time, and the function called</li>
+              <li><strong>Usage counts:</strong> how many times a day you recorded, reviewed, or viewed something</li>
+              <li><strong>Notification records:</strong> the device token used to deliver notifications, the type and time of each notification we send, and when you opened it (see Section 2D)</li>
+              <li><strong>Error reports:</strong> information about app crashes, app performance, device model, and OS version. No screenshots are attached</li>
+              <li><strong>Your approximate location:</strong> used to show the weather. Our server sends it to a weather service (Open-Meteo) without your name or account. We do not save your current location as part of your records</li>
             </ul>
-            
-            <h3>2.3 Third-Party Data</h3>
+
+            <h3>2.3 What We Receive from Other Services</h3>
             <ul>
-              <li>Data from Garmin Connect (if connected)</li>
-              <li>Data from Apple Health (if connected)</li>
-              <li>Authentication data when you sign in with Google or Apple (received through Firebase Authentication)</li>
+              <li>Authentication data when you sign in with a Google or Apple account (received through Firebase Authentication)</li>
+              <li>Garmin Connect data (if connected; see Section 2A)</li>
+              <li>Apple Health data (if connected; see Section 2C)</li>
+              <li>Runs from Strava (if you connected it in an earlier version of the app)</li>
               <li>In-App Purchase transaction records (from Apple; payment details such as card numbers never reach us)</li>
             </ul>
           </section>
-          
+
           <section class="doc-section">
             <h2>2A. Garmin Connect Data Integration</h2>
             <p>
-              When you choose to connect your Garmin Connect account to Run Diary, 
-              we access specific data to provide personalized AI coaching. This section 
-              explains what data we access, how we use it, and how we protect it.
+              When you connect your Garmin Connect account to Run Diary, we receive the data you allow on Garmin's screen.
             </p>
-            
-            <h3>2A.1 Data We Access from Garmin Connect</h3>
-            <p>With your explicit authorization, Run Diary requests access to the following Garmin Connect data:</p>
+
+            <h3>2A.1 Data We Receive from Garmin Connect</h3>
             <ul>
-              <li><strong>Activities:</strong> Running workouts including distance, duration, pace, heart rate, cadence, and GPS data</li>
-              <li><strong>Sleep Data:</strong> Sleep duration, sleep stages, and sleep quality scores</li>
-              <li><strong>Heart Rate Variability (HRV):</strong> Daily HRV measurements and stress levels</li>
-              <li><strong>VO2 Max Estimates:</strong> Fitness level estimates calculated by Garmin</li>
-              <li><strong>Training Load:</strong> Acute and chronic training load metrics</li>
-              <li><strong>Body Battery / Readiness:</strong> Daily energy level measurements</li>
+              <li><strong>Activities:</strong> workout records including distance, duration, pace, heart rate, cadence, and GPS data</li>
+              <li><strong>Sleep:</strong> sleep duration, sleep stages, and sleep scores</li>
+              <li><strong>Heart rate and stress:</strong> resting heart rate, heart rate variability (HRV), and stress level</li>
+              <li><strong>Body Battery:</strong> daily energy level values</li>
+              <li><strong>Daily activity:</strong> steps, calories burned, and similar values</li>
+              <li><strong>VO2 Max estimates and training load</strong></li>
             </ul>
-            
-            <h3>2A.2 Purpose of Garmin Data Usage</h3>
-            <p>We use Garmin Connect data exclusively to provide the following services within Run Diary:</p>
+
+            <h3>2A.2 How We Use It</h3>
+            <p>We use Garmin Connect data only for these Run Diary features:</p>
             <ul>
-              <li><strong>AI Training Suggestions:</strong> Analyzing your recent workouts, sleep, and recovery metrics to recommend appropriate daily training (aggressive, standard, or recovery options)</li>
-              <li><strong>Dynamic Pace Zone Calculation:</strong> Using your recent workout data to continuously recalibrate personalized pace zones that reflect your current fitness level</li>
-              <li><strong>Race Pacing Strategy:</strong> Predicting realistic finish times and generating split strategies based on your training history and VO2 Max estimates</li>
-              <li><strong>Context-Aware AI Coaching:</strong> Enabling our AI coach to reference your actual training data when answering questions about fatigue, recovery, or training plans</li>
+              <li>Showing it in your records, charts, and body screens</li>
+              <li>Creating daily suggestions and training plans that fit your recent training, sleep, and recovery</li>
+              <li>Calculating pace guides, predicted race times, and race pacing</li>
+              <li>Letting the AI coach answer your questions based on your actual records</li>
             </ul>
-            
-            <h3>2A.3 Garmin Data Storage and Retention</h3>
+            <p>For features that use AI, we send data to the AI only if you have agreed (see Section 2B).</p>
+
+            <h3>2A.3 Storage</h3>
             <ul>
-              <li>Garmin data is stored on servers we manage in Japan (see Section 7)</li>
-              <li>We retain only the data necessary for providing our services</li>
-              <li>Historical activity data is retained while your account is active</li>
-              <li>You can request deletion of all Garmin-sourced data at any time</li>
+              <li>We store it on servers we manage in Japan (see Section 5)</li>
+              <li>We encrypt the keys (tokens) used to connect to Garmin when we save them</li>
+              <li>We keep the data while you have an account. You can ask us to delete it at any time</li>
             </ul>
-            
-            <h3>2A.4 Garmin Data Sharing</h3>
+
+            <h3>2A.4 Sharing</h3>
             <ul>
-              <li>Your Garmin data is <strong>never sold</strong> to third parties</li>
-              <li>Garmin data is sent to AI (Gemini on Google Cloud Vertex AI) only if you have consented to sending your data to the AI, and is used solely to generate coaching responses and suggestions (see Section 2B)</li>
-              <li>No Garmin data is shared with advertisers or marketing platforms</li>
-              <li>Aggregated, anonymized statistics may be used for service improvement</li>
+              <li>We <strong>never sell</strong> your Garmin data</li>
+              <li>We do not give it to advertisers or marketing services</li>
+              <li>We send it to AI (Gemini on Google Cloud Vertex AI) only if you have agreed to sending your records to the AI. Section 2B lists what we send</li>
+              <li>We may use statistics that cannot identify you to improve our services</li>
             </ul>
-            
-            <h3>2A.5 Revoking Garmin Access</h3>
             <p>
-              You can disconnect your Garmin Connect account at any time through Run Diary's settings. 
-              Upon disconnection:
+              When you choose to send a training plan to your Garmin watch, we send the dates and content of those workouts to Garmin.
+            </p>
+
+            <h3>2A.5 Disconnecting</h3>
+            <p>
+              You can disconnect at any time in the app: "あなた" (You) → "記録の取り込み" (Import Records) →
+              "Garmin の連携を開く" (Open Garmin Connection) → "Garmin 連携を解除" (Disconnect Garmin).
             </p>
             <ul>
-              <li>We immediately stop syncing new data from Garmin Connect</li>
-              <li>Previously synced data remains until you request its deletion</li>
-              <li>You can request complete deletion of all Garmin-sourced data by contacting us at <a href="mailto:hello@1cll.com">hello@1cll.com</a></li>
+              <li>We stop importing new data right away</li>
+              <li>Data imported before then remains. To remove it, delete records one by one in the app, or ask us at <a href="mailto:hello@1cll.com">hello@1cll.com</a> to delete the data imported from Garmin</li>
             </ul>
           </section>
 
           <section class="doc-section">
             <h2>2B. Sending Your Records to the AI Coach</h2>
             <p>
-              Run Diary's coaching chat, daily suggestions, reviews, and similar features are created by sending
-              your records to an AI provider. We send your records to the AI only if you consent. The first time
-              you use an AI feature, the app shows you what is sent, where it goes, and how to stop it, and we
-              send nothing until you agree. If you do not consent, you can still use your records and charts as usual.
+              Run Diary's coaching chat, daily suggestions, training plans, reviews, and similar features are created by sending
+              your records to an AI provider. We do this only if you agree. The first time you use an AI feature, the app shows
+              you what is sent, where it goes, and how to stop it, and we send nothing until you agree.
+              If you do not agree, you can still use your records and charts as usual.
             </p>
 
             <h3>2B.1 What We Send</h3>
             <ul>
-              <li>Your runs (distance, time, pace, heart rate, laps)</li>
-              <li>Effort, mood and condition, injuries, body weight, and goal races</li>
-              <li>What you write when you ask the AI coach a question</li>
-              <li>Photos you ask the AI to read (meals, shoes, screenshots)</li>
-              <li>Notes you wrote on your records, only if you turn on "メモも送る" (Also send notes). This setting is off by default.</li>
+              <li><strong>Your runs:</strong> distance, time, pace, heart rate, laps, type of training, effort, mood and condition, and values calculated from these (such as training volume and predicted times). For voice cues during a run, also your pace, heart rate, distance, and time at that moment</li>
+              <li><strong>Your body:</strong> injuries (where and how they are progressing), body weight, and body fat percentage. If you have connected Garmin or Apple Health, also sleep, resting heart rate, heart rate variability (HRV), Body Battery, stress, and steps</li>
+              <li><strong>Goals and plans:</strong> goal race (name, date, target time), weekly distance and frequency goals, the days you can run and how many days you have run this week, level, training plan, "今週は休む・軽め" (rest or take it easy this week), and when you started using the app</li>
+              <li><strong>What you write and register:</strong> your chat with the coach, meal descriptions, photos you ask the AI to read (meals, shoes, screenshots) and the text you add to them, shoe names and distances, and your ratings of the morning recommendation</li>
             </ul>
-            <p>We do not send your name or email address.</p>
-
-            <h3>2B.2 Where It Goes</h3>
             <p>
-              Google's Gemini, through Google Cloud Vertex AI. The data is processed in a Google Cloud region
-              in the United States.
+              We send notes you wrote on your records, and comments you added to your ratings of the morning recommendation,
+              only if you turn on "メモも送る" (Also send notes). It is off by default.
             </p>
 
-            <h3>2B.3 Not Used for AI Training</h3>
+            <h3>2B.2 What We Do Not Send</h3>
             <p>
-              The data you send is not used to train Google's AI models. Google Cloud's Service Specific Terms
-              state that Google will not use the data we send to train or fine-tune any AI/ML models without
-              our prior permission or instruction.
+              We do not send your name, your email address, the titles of your records, where you ran (maps and locations),
+              or the time of day you run. However, anything you write in the chat or that appears in your photos is sent as it is.
             </p>
 
-            <h3>2B.4 How to Stop</h3>
+            <h3>2B.3 If You Agreed to an Earlier Explanation</h3>
             <p>
-              In the app, go to the "その他" (Other) tab → "プロフィール設定" (Profile Settings) →
-              "プライバシー設定" (Privacy Settings) and turn off "AI に送る" (Send to AI). Sending to the AI stops,
-              and you can still use your records and charts as usual. You can also turn "メモも送る"
-              (Also send notes) on or off at any time on the same screen.
+              We update the explanation in the app each time we add to what it lists. We send the following only for people who
+              agreed to an explanation that lists them. If you have only agreed to an earlier explanation, we do not send them
+              until you agree to the new one.
             </p>
+            <ul>
+              <li>Sleep, resting heart rate, heart rate variability, Body Battery, stress, and steps</li>
+              <li>The days you can run, your weekly frequency goal, and how many days you have run this week</li>
+              <li>Body fat percentage</li>
+            </ul>
             <p>
-              Turning it off does not remove coaching replies, reviews, or other text the AI created before then
-              from the app.
+              Earlier explanations did not mention some items, such as your weekly distance goal, level, training plan,
+              "今週は休む・軽め" (rest or take it easy this week), when you started using the app, shoe names and distances, and your
+              ratings of the morning recommendation. We send these for everyone who has agreed to sending records to the AI.
+              If you do not want them sent, turn off "AI に送る" (Send to AI).
             </p>
 
-            <h3>2B.5 Record of Your Consent</h3>
+            <h3>2B.4 Where It Goes and What Happens to It</h3>
             <p>
-              We record on our servers when you consented, which version of the explanation you agreed to, and
-              your "メモも送る" (Also send notes) choice. If you turn off "AI に送る" (Send to AI), the record of
-              when you consented is kept. If you delete your account, this record is deleted as well (see Section 7).
+              We send it to Google's Gemini, through Google Cloud Vertex AI. It is processed in a Google Cloud region in the
+              United States.
+            </p>
+            <ul>
+              <li><strong>It is not used for training.</strong> Google Cloud's Service Specific Terms state that Google will not use the data we send to train or fine-tune any AI/ML models without our prior permission or instruction</li>
+              <li><strong>Google may keep it for a limited time.</strong> According to Google's documentation, Google may store what we send and related data for up to 24 hours to respond faster. If misuse is suspected, Google may also store what we send for up to 90 days to investigate, and Google employees may look at it (<a href="https://docs.cloud.google.com/vertex-ai/generative-ai/docs/data-governance">data governance</a>, <a href="https://docs.cloud.google.com/vertex-ai/generative-ai/docs/learn/abuse-monitoring">abuse monitoring</a>)</li>
+            </ul>
+
+            <h3>2B.5 How to Stop</h3>
+            <p>
+              In the app, go to "あなた" (You) → "プライバシーと AI" (Privacy and AI) and turn off "AI に送る" (Send to AI).
+              Sending to the AI stops, and you can still use your records and charts as usual. You can also switch
+              "メモも送る" (Also send notes) on the same screen.
+            </p>
+            <p>
+              Turning it off does not remove chat replies, reviews, or other text the AI created before then from the app.
+            </p>
+
+            <h3>2B.6 Record of Your Consent</h3>
+            <p>
+              We record on our servers when you agreed, which version of the explanation you agreed to, your "メモも送る"
+              (Also send notes) choice, and when you stopped. This record is kept even if you turn off "AI に送る" (Send to AI).
+              It is deleted when your account is deleted.
+            </p>
+          </section>
+
+          <section class="doc-section">
+            <h2>2C. Apple Health Integration</h2>
+            <p>
+              We read only the Apple Health data you allow on your iPhone.
+            </p>
+
+            <h3>2C.1 What We Send to Our Servers and Store</h3>
+            <ul>
+              <li><strong>Workouts:</strong> distance, time, heart rate, and similar values</li>
+              <li><strong>Body weight, body fat percentage, and lean body mass</strong></li>
+              <li><strong>Sleep, resting heart rate, and heart rate variability:</strong> only if you tap "つなぐ" (Connect) for "睡眠・心拍" (Sleep and Heart Rate). We send one set of values per day, and the type of device or the name of the app that measured them. We do not send the detailed measurements or the name you gave your device</li>
+            </ul>
+            <p>
+              If you allow it, runs you track in the app are also written to Apple Health.
+            </p>
+
+            <h3>2C.2 How We Use It</h3>
+            <p>
+              We use it to show your records and body screens, and to make training suggestions and plans.
+              We do not use it for advertising or marketing, and we do not sell it.
+              We send it to the AI only if you have given the consent described in Section 2B.
+            </p>
+
+            <h3>2C.3 How to Stop and Delete</h3>
+            <ul>
+              <li><strong>Sleep, resting heart rate, and heart rate variability:</strong> in the app, go to "あなた" (You) → "記録の取り込み" (Import Records) → "睡眠・心拍" (Sleep and Heart Rate) and tap "取り込みをやめる" (Stop Importing). Importing stops, and the values sent to our servers are deleted</li>
+              <li><strong>Workouts, body weight, and similar data:</strong> on your iPhone, go to Settings → Privacy &amp; Security → Health → Run Diary and turn off access. We stop reading new data. Data imported before then remains</li>
+            </ul>
+            <p>In both cases, your original data in Apple Health is not changed.</p>
+          </section>
+
+          <section class="doc-section">
+            <h2>2D. Notifications</h2>
+            <p>
+              If you allow notifications, we send you "今日のおすすめ" (today's recommendation), "今日のラン" (today's run),
+              "先週の手紙" (last week's letter), and others. So that we do not send too many, we record when we sent each type of
+              notification and whether you opened it. If you do not open several in a row, we send fewer.
+            </p>
+            <p>
+              You can change the settings for each type in the app: "あなた" (You) → "通知" (Notifications) →
+              "通知の種類と静かな時間" (Notification Types and Quiet Hours). You can also turn off all notifications in your iPhone's Settings.
             </p>
           </section>
 
           <section class="doc-section">
             <h2>3. How We Use Your Information</h2>
             <ul>
-              <li>To provide and maintain our services</li>
-              <li>To personalize AI coaching and recommendations (if you have consented to sending your records to the AI)</li>
-              <li>To generate training plans and pacing strategies</li>
-              <li>To improve our services and develop new features</li>
-              <li>To communicate with you about updates and support</li>
-              <li>To ensure security and prevent fraud</li>
+              <li>To provide and run our services</li>
+              <li>To create AI suggestions and replies that fit you (if you have agreed to sending your records to the AI)</li>
+              <li>To answer your inquiries</li>
+              <li>To improve our services, develop new features, and count how they are used</li>
+              <li>To keep our services secure, prevent misuse, and investigate problems</li>
+              <li>To meet legal obligations</li>
             </ul>
           </section>
-          
+
           <section class="doc-section">
             <h2>4. Data Sharing</h2>
-            <p>We do not sell your personal information. We may share your data with:</p>
+            <p>We do not sell your personal information. We give it to other companies or parties only in these cases:</p>
             <ul>
-              <li><strong>Service Providers:</strong> Third-party services that help us operate our platform (listed below)</li>
-              <li><strong>AI Services:</strong> Gemini on Google Cloud Vertex AI, only if you have consented to sending your records to the AI (see Section 2B)</li>
-              <li><strong>Legal Requirements:</strong> When required by law or to protect our rights</li>
+              <li>When you have agreed</li>
+              <li>When required by law</li>
+              <li>When we use the services listed below to run our services</li>
             </ul>
+            <p>We may use statistics that cannot identify you to improve our services.</p>
 
-            <h3>Third-Party Services We Use</h3>
+            <h3>Services We Use</h3>
             <ul>
-              <li><strong>Xserver VPS:</strong> Our servers that store your records (in Japan)</li>
-              <li><strong>Cloudflare R2:</strong> Storage for data backups</li>
-              <li><strong>Firebase (Google):</strong> Used for the following
-                <ul>
-                  <li>Firebase Authentication: Verifying sign-in with a Google or Apple account</li>
-                  <li>Cloud Firestore: Copies of records saved by earlier versions of the app (see Section 7)</li>
-                  <li>Firebase Storage: Storing photos you post to the feed</li>
-                </ul>
-              </li>
-              <li><strong>Google Cloud Vertex AI (Gemini):</strong> AI coach features. We send records only for users who have consented to sending them to the AI (see Section 2B)</li>
-              <li><strong>Sentry:</strong> App error reports (no screenshots of your screen are sent)</li>
-              <li><strong>Apple Push Notification service:</strong> Delivering notifications</li>
-              <li><strong>Apple In-App Purchase:</strong> Purchasing paid plans. Apple handles the payment, and payment details such as card numbers never reach us</li>
-              <li><strong>Garmin Connect and Apple Health:</strong> Importing data when you choose to connect them</li>
-              <li><strong>Web3Forms:</strong> Sending the contact form on our website</li>
+              <li><strong>Xserver VPS:</strong> our servers that store your records (in Japan)</li>
+              <li><strong>Cloudflare R2:</strong> storage for database backups</li>
+              <li><strong>Firebase (Google):</strong> verifying sign-in (Authentication), storing photos you post to the feed (Storage), and copies of records saved by earlier versions of the app (Cloud Firestore; see 5.1)</li>
+              <li><strong>Google Cloud Vertex AI (Gemini):</strong> AI coach features. We send data only for people who have agreed to it (see Section 2B)</li>
+              <li><strong>Sentry:</strong> error reports</li>
+              <li><strong>Open-Meteo:</strong> weather forecasts. We send only an approximate location. According to Open-Meteo, logs that may include locations are kept for up to 90 days</li>
+              <li><strong>Apple Push Notification service:</strong> delivering notifications</li>
+              <li><strong>Apple In-App Purchase:</strong> buying paid plans. Apple handles the payment</li>
+              <li><strong>Garmin Connect and Strava:</strong> importing data if you have connected them, and sending workouts to your Garmin watch</li>
+              <li><strong>Web3Forms:</strong> sending the contact form on our website</li>
             </ul>
           </section>
-          
+
           <section class="doc-section">
-            <h2>5. Data Security</h2>
+            <h2>5. Data Storage and Deletion</h2>
+
+            <h3>5.1 Where We Store It</h3>
             <p>
-              We implement appropriate technical and organizational measures to protect your data,
-              including encryption, secure authentication, and regular security audits.
-              However, no method of transmission over the Internet is 100% secure.
+              Your Run Diary records are stored on servers we manage (an Xserver VPS in Japan).
+              Photos you add to your records and FIT files are on the same servers. We back up the database every night and store the backups in Cloudflare R2.
             </p>
-          </section>
-          
-          <section class="doc-section">
-            <h2>6. Your Rights</h2>
-            <p>Depending on your location (particularly if you are in the EEA), you have the following rights regarding your personal data:</p>
+            <p>
+              Earlier versions of the app also saved some records (runs tracked in the app and runs imported from Apple Health)
+              and device tokens for notifications in Google's Firebase (Cloud Firestore). The current version does not.
+            </p>
+
+            <h3>5.2 Photos</h3>
             <ul>
-              <li><strong>Right of Access:</strong> Request a copy of the personal data we hold about you</li>
-              <li><strong>Right to Rectification:</strong> Request correction of inaccurate or incomplete data</li>
-              <li><strong>Right to Erasure ("Right to be Forgotten"):</strong> Request deletion of your personal data</li>
-              <li><strong>Right to Data Portability:</strong> Receive your data in a structured, machine-readable format</li>
-              <li><strong>Right to Restrict Processing:</strong> Request limitation of how we use your data</li>
-              <li><strong>Right to Object:</strong> Object to processing based on legitimate interests</li>
-              <li><strong>Right to Withdraw Consent:</strong> Withdraw consent at any time (without affecting the lawfulness of processing before withdrawal)</li>
+              <li><strong>Photos of your records and shoes:</strong> we remove the location, time, and device model before saving them on our servers. You can delete photos on your records one by one by opening them on the record's screen. Photos sent before December 22, 2026 may still contain this information. If you are concerned about a photo, please delete it or contact us</li>
+              <li><strong>Meal photos:</strong> we hold them on our servers while they are being read, and delete them when that is done</li>
+              <li><strong>Screenshots used to read a run:</strong> we read them on the spot and do not save them on our servers</li>
+              <li><strong>Photos you post to the feed:</strong> stored in Google's Firebase Storage</li>
             </ul>
-            <p>To exercise these rights, please contact us at <a href="mailto:hello@1cll.com">hello@1cll.com</a>. We will respond within 30 days.</p>
-            
-            <h3>6.1 Right to Lodge a Complaint</h3>
+            <p>Section 2B.4 explains how Google handles photos you ask the AI to read.</p>
+
+            <h3>5.3 How Long We Keep It</h3>
             <p>
-              If you believe your data protection rights have been violated, you have the right to lodge a complaint 
-              with a supervisory authority. For EEA residents, you can contact your local Data Protection Authority.
+              We keep your data while you have an account, or for the period required by law.
+              You can delete records one by one. Deleting a record also deletes its photos and FIT file.
             </p>
-          </section>
-          
-          <section class="doc-section">
-            <h2>7. Data Storage and Retention</h2>
+
+            <h3>5.4 Deleting Your Account</h3>
             <p>
-              Your Run Diary records (runs, profile, body weight and other body records, and so on) are stored in
-              a database on servers we manage (an Xserver VPS in Japan). Photos you add to your records and other files
-              are stored on the same servers. Photos you post to the feed are stored in Google's Firebase Storage.
-              Nightly backups are stored in Cloudflare R2.
-            </p>
-            <p>
-              Earlier versions of the app also saved some of your records (runs tracked in the app and runs imported from
-              Apple Health) and device tokens for notifications in Google's Firebase (Cloud Firestore). The current version
-              no longer does. Anything already saved there is deleted together with your other data when you delete your
-              account. We use Firebase Authentication to verify sign-in.
-            </p>
-            <p>
-              We retain your data for as long as your account is active or as needed to provide services.
-              You can delete your account in the app from the "その他" (Other) tab → "プロフィール設定" (Profile Settings) →
-              "アカウントを削除" (Delete Account), or request deletion of your account and associated data
-              by contacting us at any time. Your data is deleted 30 days after you request deletion. Until then, you can
-              cancel the deletion in the app by signing in again with the same method.
-            </p>
-          </section>
-          
-          <section class="doc-section">
-            <h2>8. Children's Privacy</h2>
-            <p>
-              Our services are not intended for children under 13. We do not knowingly collect
-              personal information from children under 13.
-            </p>
-          </section>
-          
-          <section class="doc-section">
-            <h2>9. International Data Transfers</h2>
-            <p>
-              Your personal data may be transferred to and processed in countries outside your country of residence,
-              including Japan and the United States. Your Run Diary records are stored on our servers in Japan, but the
-              following may be stored or processed outside Japan, such as in the United States:
+              In the app, go to "あなた" (You) → "ヘルプ・規約・アカウント" (Help, Terms, and Account) →
+              "アカウントを削除" (Delete Account). If you cannot use the app, contact us by the contact form or email.
             </p>
             <ul>
-              <li>What we send to the AI if you have consented: processed in a Google Cloud region in the United States (see Section 2B)</li>
-              <li>Error reports (Sentry): processed in the United States</li>
-              <li>Firebase (sign-in verification, photos you post to the feed, and copies of records saved by earlier versions of the app): may be stored or processed outside Japan</li>
-              <li>Backups in Cloudflare R2: may be stored outside Japan</li>
+              <li><strong>When you request deletion:</strong> we stop importing from Garmin and Strava and stop notifications. Runs and photos on that iPhone that have not been sent yet are also removed. We first send the runs to our servers, and if some cannot be sent, we ask you whether they may be removed</li>
+              <li><strong>For 30 days:</strong> you can cancel in the app by signing in again with the same method</li>
+              <li><strong>After 30 days:</strong> we delete your records, photos, GPS tracks, profile, chat with the coach, and consent record from our servers. We also delete the copies of records, feed photos, and sign-in information in Firebase, and remove the connections with Garmin and Strava</li>
+            </ul>
+            <p>Deleting your account does not cancel a paid plan. Please cancel it in the App Store subscription settings.</p>
+
+            <h3>5.5 What Remains After You Delete Your Account</h3>
+            <ul>
+              <li>In-App Purchase transaction records, which we keep for accounting. They do not include your name, email address, or card number</li>
+              <li>Data in nightly backups. It remains after deletion until we delete the older backups</li>
+              <li>Public challenges you created. We keep them without the information about who created them</li>
+            </ul>
+          </section>
+
+          <section class="doc-section">
+            <h2>6. Data Security</h2>
+            <p>
+              We take measures to protect your personal information from unauthorized access, loss, alteration, and leaks.
+              Communication between the app and our servers is encrypted (HTTPS).
+              However, we cannot guarantee that sending data over the internet is completely secure.
+            </p>
+          </section>
+
+          <section class="doc-section">
+            <h2>7. Your Rights</h2>
+            <p>
+              You can get your runs as a CSV or JSON file in the app: "あなた" (You) → "データを書き出す" (Export Data).
+            </p>
+            <p>Depending on where you live (particularly in the EEA), you have the following rights regarding your personal data:</p>
+            <ul>
+              <li><strong>Right of access:</strong> ask for a copy of the personal data we hold about you</li>
+              <li><strong>Right to rectification:</strong> ask us to correct inaccurate or incomplete data</li>
+              <li><strong>Right to erasure ("right to be forgotten"):</strong> ask us to delete your personal data</li>
+              <li><strong>Right to data portability:</strong> receive your data in a machine-readable format</li>
+              <li><strong>Right to restrict processing:</strong> ask us to limit how we use your data</li>
+              <li><strong>Right to object:</strong> object to processing based on legitimate interests</li>
+              <li><strong>Right to withdraw consent:</strong> withdraw consent at any time (this does not affect the lawfulness of processing before you withdraw)</li>
             </ul>
             <p>
-              For transfers from the EEA, we rely on:
+              To use these rights, please contact us at <a href="mailto:hello@1cll.com">hello@1cll.com</a>. We will respond within 30 days.
             </p>
+
+            <h3>7.1 Right to Lodge a Complaint</h3>
+            <p>
+              If you believe your data protection rights have been violated, you can lodge a complaint with a supervisory authority.
+              If you live in the EEA, you can contact the data protection authority in your country. If you live in Japan, you can
+              contact the Personal Information Protection Commission.
+            </p>
+          </section>
+
+          <section class="doc-section">
+            <h2>8. Cookies and External Services on This Website</h2>
+            <p>
+              This website (www.1cll.com) and the Run Diary app do not use cookies for analytics or advertising.
+              Our other services may use cookies.
+            </p>
+            <p>
+              This website uses Google Fonts to display text. When you open a page, your device's IP address and similar information are sent to Google.
+            </p>
+          </section>
+
+          <section class="doc-section">
+            <h2>9. Children's Privacy</h2>
+            <p>
+              Our services are not intended for people under 16. We do not knowingly collect personal information from
+              people under 16. If we learn that we have received it, we will delete it promptly.
+            </p>
+          </section>
+
+          <section class="doc-section">
+            <h2>10. Changes to This Policy</h2>
+            <p>
+              When we change this policy, we post it on this page and update the "Last updated" date. We also announce important
+              changes in our services. When we add to what we send to the AI, we update the explanation in the app.
+            </p>
+          </section>
+
+          <section class="doc-section">
+            <h2>11. International Data Transfers</h2>
+            <p>
+              Your Run Diary records are stored on our servers in Japan, but the following may be stored or processed outside Japan:
+            </p>
+            <ul>
+              <li><strong>What we send to the AI (if you have agreed):</strong> processed in a Google Cloud region in the United States</li>
+              <li><strong>Error reports (Sentry):</strong> processed in the United States</li>
+              <li><strong>Approximate location for the weather (Open-Meteo):</strong> operated by a company in Switzerland</li>
+              <li><strong>What is stored in Firebase</strong> (sign-in information, feed photos, and copies of records saved by earlier versions of the app)</li>
+              <li><strong>Backups (Cloudflare R2)</strong></li>
+            </ul>
+            <p>For transfers from the EEA, we rely on:</p>
             <ul>
               <li>Adequacy decisions by the European Commission (e.g., Japan)</li>
               <li>Standard Contractual Clauses (SCCs) approved by the European Commission</li>
               <li>Service providers' participation in recognized frameworks</li>
             </ul>
           </section>
-          
+
           <section class="doc-section">
-            <h2>10. Automated Decision-Making and AI Processing</h2>
+            <h2>12. Automated Decision-Making and AI Processing</h2>
             <p>
-              Run Diary uses AI (Gemini on Google Cloud Vertex AI) to provide personalized training recommendations.
-              This constitutes automated processing of your data. However:
+              Run Diary uses AI (Gemini on Google Cloud Vertex AI) to create training suggestions and similar content.
+              This is automated processing of your data.
             </p>
             <ul>
-              <li>Your records are sent to the AI only if you have consented (see Section 2B)</li>
-              <li>AI recommendations are <strong>suggestions only</strong> and do not constitute binding decisions</li>
-              <li>You are free to follow or ignore any AI-generated advice</li>
-              <li>No significant decisions affecting your legal rights are made solely by automated means</li>
-              <li>You can request human review of any AI-generated recommendations by contacting us</li>
+              <li>We send your records to the AI only if you have agreed (see Section 2B)</li>
+              <li>AI suggestions are <strong>for reference</strong>. You are free to follow them or not</li>
+              <li>AI suggestions do not replace a doctor's diagnosis or treatment. If you have pain or feel unwell, please consult a medical professional</li>
+              <li>We do not make important decisions that affect your legal rights by automated processing alone</li>
+              <li>If you would like a person to review an AI suggestion, please contact us</li>
             </ul>
           </section>
-          
+
           <section class="doc-section">
-            <h2>11. Changes to This Policy</h2>
-            <p>
-              We may update this Privacy Policy from time to time. We will notify you of any changes
-              by posting the new Privacy Policy on this page and updating the "Last updated" date.
-            </p>
-          </section>
-          
-          <section class="doc-section">
-            <h2>12. Contact Us</h2>
-            <p>
-              If you have any questions about this Privacy Policy or wish to exercise your data protection rights, please contact us:
-            </p>
+            <h2>13. Contact Us</h2>
+            <p>If you have questions about this policy or want to use your rights, please contact us:</p>
             <ul>
               <li>Email: <a href="mailto:hello@1cll.com">hello@1cll.com</a></li>
-              <li>Website: <a href="https://www.1cll.com">https://www.1cll.com</a></li>
+              <li>Contact form: <a href="/en/contact">/en/contact</a></li>
             </ul>
             <p>
-              We aim to respond to all legitimate requests within 30 days. If your request is particularly complex,
-              we may require an additional 30 days and will notify you accordingly.
+              We respond within 30 days. If your request is particularly complex, we may need another 30 days, and we will tell you in advance.
             </p>
           </section>
         </div>
@@ -417,6 +528,16 @@ const lastUpdated = 'December 21, 2026';
   
   .doc-section li {
     margin-bottom: 0.5rem;
+  }
+  
+  .summary {
+    padding: 1.5rem;
+    border-radius: 0.75rem;
+    background-color: var(--color-bg-alt);
+  }
+  
+  .summary ul {
+    margin-bottom: 0;
   }
   
   .doc-section a {
