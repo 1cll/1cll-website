@@ -2,56 +2,11 @@
 import Layout from '../../layouts/Layout.astro';
 import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
-
-const features = [
-  {
-    icon: '🗺️',
-    title: 'ルート計画 & ナビゲーション',
-    description: 'AIがあなたの体力レベルに合わせた最適ルートを提案。動的な難易度評価、エスケープルート表示、天候変化時の自動ルート変更で安全な登山をサポートします。',
-  },
-  {
-    icon: '📍',
-    title: 'マップ & GPS',
-    description: 'リアルタイム位置追跡、オフライン地図対応、3D地形表示、GPSノイズフィルタリングで、電波の届かない山中でも正確なナビゲーションを提供します。',
-  },
-  {
-    icon: '🆘',
-    title: '安全 & 緊急対応',
-    description: 'ワンタップSOS発信、危険区域アラート、落雷・雪崩リスク表示、高山病モニター。万が一の事態にも迅速に対応できます。',
-  },
-  {
-    icon: '🌤️',
-    title: '山岳気象',
-    description: '山岳特化の天気予報、気圧計連携、雨雲レーダー、天候に応じた装備推奨リンクで、変わりやすい山の天気に備えましょう。',
-  },
-  {
-    icon: '💪',
-    title: 'フィットネス & 健康',
-    description: 'カロリー消費追跡、疲労度モデル、水分補給リマインダー、ペース分析。あなたの体調をリアルタイムでモニタリングします。',
-  },
-  {
-    icon: '📝',
-    title: '記録 & 共有',
-    description: 'GPXインポート/エクスポート、自動山行レポート生成、タイムラプス動画、ヒートマップ、PDF出力で登山の思い出を残しましょう。',
-  },
-  {
-    icon: '👥',
-    title: 'コミュニティ',
-    description: 'リアルタイム位置共有、グループダッシュボード、パートナーマッチング、混雑情報で仲間との登山をもっと楽しく安全に。',
-  },
-  {
-    icon: '🧠',
-    title: 'AI/ML エンジン',
-    description: 'AI ルート推薦、ML疲労予測、MLリスクアセスメント、山岳チャットボット。最新の機械学習であなたの登山を最適化します。',
-  },
-];
-
-
 ---
 
 <Layout
-  title="YAMAGO - 山へ行く人のためのアプリ"
-  description="YAMAGO（ヤマゴ）は、ルート計画、GPS追跡、緊急SOS、山岳気象、AI分析などを備えた総合登山アプリです。山登りをもっと楽しく、もっと安全に。"
+  title="YAMAGO - 山へ行く人のためのアプリ（準備中）"
+  description="YAMAGO（ヤマゴ）は、山へ行く人のためのアプリです。いまは準備中です。"
 >
   <Header currentPath="/products/yamago" />
 
@@ -61,19 +16,12 @@ const features = [
       <div class="container">
         <div class="hero-grid">
           <div class="hero-content">
-            <span class="badge">🏔️ 総合登山プラットフォーム</span>
+            <span class="badge">準備中</span>
             <h1>YAMAGO</h1>
             <p class="tagline">山へ行く人のためのアプリ</p>
-            <p class="subtitle">山登りをもっと楽しく、もっと安全に</p>
             <p class="description">
-              ルート計画からGPS追跡、緊急SOS、山岳気象、フィットネス管理、AI分析まで、
-              登山のすべてをカバーするアプリです。
+              いまは準備中です。使えるようになったら、このページでお知らせします。
             </p>
-            <div class="hero-buttons">
-              <a href="#features" class="btn btn-primary">
-                機能を見る
-              </a>
-            </div>
           </div>
 
           <div class="hero-image">
@@ -120,42 +68,6 @@ const features = [
               </div>
             </div>
           </div>
-        </div>
-      </div>
-    </section>
-
-
-    <!-- Features -->
-    <section id="features" class="section features">
-      <div class="container">
-        <div class="section-title">
-          <h2>機能</h2>
-          <p>登山のあらゆるシーンをカバーする8つの機能カテゴリ</p>
-        </div>
-
-        <div class="features-grid">
-          {features.map(feature => (
-            <div class="feature-card">
-              <div class="feature-icon">{feature.icon}</div>
-              <h3>{feature.title}</h3>
-              <p>{feature.description}</p>
-            </div>
-          ))}
-        </div>
-      </div>
-    </section>
-
-
-
-    <!-- CTA -->
-    <section class="section cta">
-      <div class="container">
-        <div class="cta-content">
-          <h2>YAMAGOで山登りをもっと楽しく</h2>
-          <p>
-            AI搭載の総合登山プラットフォームで、
-            安全で充実した山行を体験しましょう。
-          </p>
         </div>
       </div>
     </section>

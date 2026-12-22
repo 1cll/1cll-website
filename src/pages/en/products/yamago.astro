@@ -2,56 +2,11 @@
 import Layout from '../../../layouts/Layout.astro';
 import Header from '../../../components/Header.astro';
 import Footer from '../../../components/Footer.astro';
-
-const features = [
-  {
-    icon: '🗺️',
-    title: 'Route Planning & Navigation',
-    description: 'AI recommends optimal routes based on your fitness level. Dynamic difficulty ratings, escape route display, and automatic rerouting during weather changes keep you safe.',
-  },
-  {
-    icon: '📍',
-    title: 'Maps & GPS',
-    description: 'Real-time location tracking, offline maps, 3D terrain visualization, and GPS noise filtering provide accurate navigation even in areas without cell service.',
-  },
-  {
-    icon: '🆘',
-    title: 'Safety & Emergency',
-    description: 'One-tap SOS, hazard zone alerts, lightning and avalanche risk indicators, and altitude sickness monitoring. Be prepared for any emergency.',
-  },
-  {
-    icon: '🌤️',
-    title: 'Mountain Weather',
-    description: 'Mountain-specific weather forecasts, barometer integration, rain radar, and weather-gear recommendations help you prepare for rapidly changing conditions.',
-  },
-  {
-    icon: '💪',
-    title: 'Fitness & Health',
-    description: 'Calorie tracking, fatigue modeling, hydration reminders, and pace analysis. Monitor your physical condition in real time throughout your hike.',
-  },
-  {
-    icon: '📝',
-    title: 'Recording & Sharing',
-    description: 'GPX import/export, auto-generated trip reports, timelapse videos, heatmaps, and PDF export to preserve and share your mountain memories.',
-  },
-  {
-    icon: '👥',
-    title: 'Community',
-    description: 'Real-time location sharing, group dashboards, partner matching, and crowding information make group hiking safer and more enjoyable.',
-  },
-  {
-    icon: '🧠',
-    title: 'AI/ML Engine',
-    description: 'AI route recommendations, ML fatigue prediction, ML risk assessment, and mountain chatbot. Cutting-edge machine learning optimizes your hiking experience.',
-  },
-];
-
-
 ---
 
 <Layout
-  title="YAMAGO - The App for Mountain Goers"
-  description="YAMAGO is a comprehensive mountain hiking platform with route planning, GPS tracking, emergency SOS, mountain weather, and AI analysis. Make hiking more fun and safer."
+  title="YAMAGO - An app for people who go to the mountains (in development)"
+  description="YAMAGO is an app for people who go to the mountains. It is in development."
   lang="en"
 >
   <Header currentPath="/en/products/yamago" lang="en" />
@@ -62,19 +17,12 @@ const features = [
       <div class="container">
         <div class="hero-grid">
           <div class="hero-content">
-            <span class="badge">🏔️ Mountain Hiking Platform</span>
+            <span class="badge">In development</span>
             <h1>YAMAGO</h1>
             <p class="tagline">The App for Mountain Goers</p>
-            <p class="subtitle">Make hiking more fun and safer</p>
             <p class="description">
-              A comprehensive platform covering everything from route planning to GPS tracking,
-              emergency SOS, mountain weather, fitness management, and AI analysis.
+              It is not available yet. We will post an update here when it is ready.
             </p>
-            <div class="hero-buttons">
-              <a href="#features" class="btn btn-primary">
-                View Features
-              </a>
-            </div>
           </div>
 
           <div class="hero-image">
@@ -116,42 +64,6 @@ const features = [
               </div>
             </div>
           </div>
-        </div>
-      </div>
-    </section>
-
-
-    <!-- Features -->
-    <section id="features" class="section features">
-      <div class="container">
-        <div class="section-title">
-          <h2>Features</h2>
-          <p>Eight feature categories covering every aspect of mountain hiking</p>
-        </div>
-
-        <div class="features-grid">
-          {features.map(feature => (
-            <div class="feature-card">
-              <div class="feature-icon">{feature.icon}</div>
-              <h3>{feature.title}</h3>
-              <p>{feature.description}</p>
-            </div>
-          ))}
-        </div>
-      </div>
-    </section>
-
-
-
-    <!-- CTA -->
-    <section class="section cta">
-      <div class="container">
-        <div class="cta-content">
-          <h2>Make Hiking More Fun with YAMAGO</h2>
-          <p>
-            Experience safe and fulfilling mountain adventures
-            with our AI-powered comprehensive hiking platform.
-          </p>
         </div>
       </div>
     </section>
