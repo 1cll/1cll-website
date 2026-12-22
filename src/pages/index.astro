@@ -182,44 +182,7 @@ const features = [
           <div class="product-image">
             <div class="phone-mockup">
               <div class="phone-screen">
-                <div class="screen-header">
-                  <span class="time">9:41</span>
-                </div>
-                <div class="app-ui">
-                  <div class="app-nav">
-                    <span>🏃</span>
-                    <span class="app-title">Run Diary</span>
-                    <span>⚙️</span>
-                  </div>
-                  <div class="run-card">
-                    <div class="run-date">2026年1月8日（水）</div>
-                    <div class="run-stats">
-                      <div class="stat">
-                        <div class="stat-value">10.5</div>
-                        <div class="stat-label">km</div>
-                      </div>
-                      <div class="stat">
-                        <div class="stat-value">52:30</div>
-                        <div class="stat-label">時間</div>
-                      </div>
-                      <div class="stat">
-                        <div class="stat-value">5:00</div>
-                        <div class="stat-label">/km</div>
-                      </div>
-                    </div>
-                  </div>
-                  <div class="weekly-bar">
-                    <div class="weekly-label">今週の走行距離</div>
-                    <div class="weekly-progress">
-                      <div class="weekly-fill"></div>
-                    </div>
-                    <div class="weekly-text">32.5 / 50 km</div>
-                  </div>
-                  <div class="chat-bubble">
-                    <span>🤖</span>
-                    <p>今週の走行距離は順調です！次のレースに向けて、少しペースを上げていきましょう。</p>
-                  </div>
-                </div>
+                <img src="/images/run-diary/app-today.webp" alt="今日の画面の見本。本番までの日数、今日の練習、今週の予定が並ぶ" width="600" height="1320" />
               </div>
             </div>
           </div>
@@ -655,7 +618,7 @@ const features = [
 
   .phone-mockup {
     width: 280px;
-    height: 560px;
+    height: auto;
     background: linear-gradient(135deg, #1a1a2e, #16213e);
     border-radius: 40px;
     padding: 12px;
@@ -664,121 +627,16 @@ const features = [
 
   .phone-screen {
     width: 100%;
-    height: 100%;
+    height: auto;
     background: #0f172a;
     border-radius: 28px;
     overflow: hidden;
   }
 
-  .screen-header {
-    padding: 0.5rem 1rem;
-    text-align: center;
-  }
-
-  .time {
-    color: white;
-    font-size: 0.8rem;
-    font-weight: 600;
-  }
-
-  .app-ui {
-    padding: 0 0.75rem 0.75rem;
-  }
-
-  .app-nav {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 0.5rem 0;
-    color: white;
-  }
-
-  .app-title {
-    font-weight: 600;
-    font-size: 0.95rem;
-  }
-
-  .run-card {
-    background: linear-gradient(135deg, var(--color-primary), var(--color-primary-dark));
-    border-radius: var(--radius-lg);
-    padding: 0.75rem;
-    margin-bottom: 0.6rem;
-  }
-
-  .run-date {
-    color: rgba(255, 255, 255, 0.8);
-    font-size: 0.65rem;
-    margin-bottom: 0.5rem;
-  }
-
-  .run-stats {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 0.5rem;
-    text-align: center;
-  }
-
-  .stat-value {
-    font-size: 1.25rem;
-    font-weight: 700;
-    color: white;
-  }
-
-  .stat-label {
-    font-size: 0.6rem;
-    color: rgba(255, 255, 255, 0.7);
-  }
-
-  .weekly-bar {
-    background: rgba(255, 255, 255, 0.08);
-    border-radius: var(--radius-md);
-    padding: 0.6rem 0.75rem;
-    margin-bottom: 0.6rem;
-  }
-
-  .weekly-label {
-    color: rgba(255, 255, 255, 0.6);
-    font-size: 0.6rem;
-    margin-bottom: 0.3rem;
-  }
-
-  .weekly-progress {
-    height: 5px;
-    background: rgba(255, 255, 255, 0.15);
-    border-radius: 3px;
-    margin-bottom: 0.25rem;
-  }
-
-  .weekly-fill {
-    width: 65%;
-    height: 100%;
-    background: linear-gradient(90deg, #3b82f6, #10b981);
-    border-radius: 3px;
-  }
-
-  .weekly-text {
-    color: rgba(255, 255, 255, 0.8);
-    font-size: 0.6rem;
-    font-weight: 600;
-  }
-
-  .chat-bubble {
-    display: flex;
-    gap: 0.5rem;
-    background: rgba(255, 255, 255, 0.1);
-    border-radius: var(--radius-lg);
-    padding: 0.6rem;
-  }
-
-  .chat-bubble span {
-    font-size: 1.1rem;
-    flex-shrink: 0;
-  }
-
-  .chat-bubble p {
-    color: white;
-    font-size: 0.7rem;
-    line-height: 1.4;
+  .phone-screen img {
+    display: block;
+    width: 100%;
+    height: auto;
   }
   
   @media (max-width: 960px) {

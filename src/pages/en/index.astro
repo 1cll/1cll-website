@@ -179,46 +179,7 @@ const features = [
           <div class="product-visual">
             <div class="phone-mockup">
               <div class="phone-screen">
-                <div class="screen-header">
-                  <span class="time">9:41</span>
-                </div>
-                <div class="app-ui">
-                  <div class="app-nav">
-                    <span>🏃</span>
-                    <span class="app-title">Run Diary</span>
-                    <span>⚙️</span>
-                  </div>
-                  <div class="run-card">
-                    <div class="run-date">Jan 8, 2026 (Wed)</div>
-                    <div class="run-stats">
-                      <div class="stat">
-                        <div class="stat-value">10.5</div>
-                        <div class="stat-label">km</div>
-                      </div>
-                      <div class="stat">
-                        <div class="stat-value">52:30</div>
-                        <div class="stat-label">time</div>
-                      </div>
-                      <div class="stat">
-                        <div class="stat-value">5:00</div>
-                        <div class="stat-label">/km</div>
-                      </div>
-                    </div>
-                  </div>
-                  <div class="weekly-bar">
-                    <div class="weekly-label">Weekly mileage</div>
-                    <div class="weekly-progress">
-                      <div class="weekly-fill"></div>
-                    </div>
-                    <div class="weekly-text">32.5 / 50 km</div>
-                  </div>
-                  <div class="ai-chat">
-                    <div class="ai-avatar">🤖</div>
-                    <div class="ai-message">
-                      <p>Great run! Your pace of 5:00/km is right on target. Try pushing to 4:50/km next time!</p>
-                    </div>
-                  </div>
-                </div>
+                <img src="/images/run-diary/app-today.webp" alt="Sample of the Today screen (in Japanese): days until the race, today's workout, and this week's schedule" width="600" height="1320" />
               </div>
             </div>
           </div>
@@ -613,7 +574,7 @@ const features = [
 
   .phone-mockup {
     width: 280px;
-    height: 560px;
+    height: auto;
     background: #1a1a1a;
     border-radius: 40px;
     padding: 12px;
@@ -622,132 +583,16 @@ const features = [
 
   .phone-screen {
     width: 100%;
-    height: 100%;
+    height: auto;
     background: #0f172a;
     border-radius: 30px;
     overflow: hidden;
   }
 
-  .screen-header {
-    padding: 0.5rem 1rem;
-    text-align: center;
-  }
-
-  .time {
-    font-size: 0.8rem;
-    font-weight: 600;
-    color: white;
-  }
-
-  .app-ui {
-    padding: 0 0.75rem 0.75rem;
-  }
-
-  .app-nav {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 0.5rem 0;
-    color: white;
-  }
-
-  .app-title {
-    font-weight: 600;
-    font-size: 0.95rem;
-  }
-
-  .run-card {
-    background: linear-gradient(135deg, #3b82f6 0%, #8b5cf6 100%);
-    border-radius: 12px;
-    padding: 0.75rem;
-    color: white;
-    margin-bottom: 0.6rem;
-  }
-
-  .run-date {
-    font-size: 0.65rem;
-    opacity: 0.9;
-    margin-bottom: 0.5rem;
-  }
-
-  .run-stats {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 0.5rem;
-    text-align: center;
-  }
-
-  .stat {
-    text-align: center;
-  }
-
-  .stat-value {
-    font-size: 1.25rem;
-    font-weight: 700;
-  }
-
-  .stat-label {
-    font-size: 0.6rem;
-    opacity: 0.8;
-  }
-
-  .weekly-bar {
-    background: rgba(255, 255, 255, 0.08);
-    border-radius: var(--radius-md);
-    padding: 0.6rem 0.75rem;
-    margin-bottom: 0.6rem;
-  }
-
-  .weekly-label {
-    color: rgba(255, 255, 255, 0.6);
-    font-size: 0.6rem;
-    margin-bottom: 0.3rem;
-  }
-
-  .weekly-progress {
-    height: 5px;
-    background: rgba(255, 255, 255, 0.15);
-    border-radius: 3px;
-    margin-bottom: 0.25rem;
-  }
-
-  .weekly-fill {
-    width: 65%;
-    height: 100%;
-    background: linear-gradient(90deg, #3b82f6, #10b981);
-    border-radius: 3px;
-  }
-
-  .weekly-text {
-    color: rgba(255, 255, 255, 0.8);
-    font-size: 0.6rem;
-    font-weight: 600;
-  }
-
-  .ai-chat {
-    display: flex;
-    gap: 0.5rem;
-  }
-
-  .ai-avatar {
-    width: 32px;
-    height: 32px;
-    background: rgba(59, 130, 246, 0.3);
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 0.9rem;
-    flex-shrink: 0;
-  }
-
-  .ai-message {
-    background: rgba(255, 255, 255, 0.1);
-    border-radius: 12px;
-    padding: 0.6rem;
-    font-size: 0.7rem;
-    color: white;
-    line-height: 1.4;
+  .phone-screen img {
+    display: block;
+    width: 100%;
+    height: auto;
   }
   
   /* YAMAGO Badge */
@@ -996,7 +841,7 @@ const features = [
     
     .phone-mockup {
       width: 240px;
-      height: 500px;
+      height: auto;
     }
     
     .product-features {

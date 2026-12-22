@@ -98,6 +98,7 @@ const garminFeatures = [
         <div class="hero-grid">
           <div class="hero-content">
             <span class="badge">🏃 ランニングアプリ</span>
+            <img class="app-icon" src="/images/run-diary/app-icon.webp" alt="" width="96" height="96" />
             <h1>Run Diary</h1>
             <p class="tagline">AIコーチ付きランニング日誌</p>
             <p class="description">
@@ -119,46 +120,7 @@ const garminFeatures = [
           <div class="hero-image">
             <div class="phone-mockup large">
               <div class="phone-screen">
-                <div class="screen-header">
-                  <span class="time">9:41</span>
-                </div>
-                <div class="app-ui">
-                  <div class="app-nav">
-                    <span>🏃</span>
-                    <span class="app-title">Run Diary</span>
-                    <span>⚙️</span>
-                  </div>
-                  <div class="run-card">
-                    <div class="run-date">2026年1月8日（水）</div>
-                    <div class="run-stats">
-                      <div class="stat">
-                        <div class="stat-value">10.5</div>
-                        <div class="stat-label">km</div>
-                      </div>
-                      <div class="stat">
-                        <div class="stat-value">52:30</div>
-                        <div class="stat-label">時間</div>
-                      </div>
-                      <div class="stat">
-                        <div class="stat-value">5:00</div>
-                        <div class="stat-label">/km</div>
-                      </div>
-                    </div>
-                  </div>
-                  <div class="weekly-bar">
-                    <div class="weekly-label">今週の走行距離</div>
-                    <div class="weekly-progress">
-                      <div class="weekly-fill"></div>
-                    </div>
-                    <div class="weekly-text">32.5 / 50 km</div>
-                  </div>
-                  <div class="ai-chat">
-                    <div class="ai-avatar">🤖</div>
-                    <div class="ai-message">
-                      <p>素晴らしい走りでした！ペース5:00/kmは目標通りです。次回は少しペースを上げて、4:50/kmにチャレンジしてみましょう。</p>
-                    </div>
-                  </div>
-                </div>
+                <img src="/images/run-diary/app-today.webp" alt="今日の画面の見本。本番までの日数、今日の練習、今週の予定が並ぶ" width="600" height="1320" />
               </div>
             </div>
           </div>
@@ -190,41 +152,41 @@ const garminFeatures = [
     <section class="section screenshots">
       <div class="container">
         <div class="section-title">
-          <h2>画面のイメージ</h2>
-          <p>以前の Web 版の画面をもとにしたイメージです。準備中の iPhone アプリとは見た目が違います</p>
+          <h2>アプリの画面</h2>
+          <p>準備中の iPhone アプリの画面です。数字や予定は見本です</p>
         </div>
         
         <div class="screenshots-grid">
           <div class="screenshot-item">
             <div class="screenshot-frame">
-              <img src="/images/run-diary/coach.svg" alt="AIコーチ相談画面のイメージ（以前の Web 版）" loading="lazy" />
+              <img src="/images/run-diary/app-today.webp" alt="今日の画面の見本。本番までの日数、今日の練習、今週の予定が並ぶ" width="600" height="1320" loading="lazy" />
             </div>
-            <h4>AIコーチに相談</h4>
-            <p>これまでの記録をふまえて、振り返りや計画の相談ができます</p>
+            <h4>今日の練習</h4>
+            <p>本番までの日数と、今日の練習を最初に見せます</p>
           </div>
           
           <div class="screenshot-item">
             <div class="screenshot-frame">
-              <img src="/images/run-diary/history.svg" alt="トレーニング実績画面のイメージ（以前の Web 版）" loading="lazy" />
+              <img src="/images/run-diary/app-plan.webp" alt="計画の画面の見本。本番までの道のりと、日ごとの練習が並ぶ" width="600" height="1320" loading="lazy" />
             </div>
-            <h4>トレーニング実績</h4>
-            <p>走った記録を一覧で見て、1 本ずつ振り返れます</p>
-          </div>
-          
-          <div class="screenshot-item">
-            <div class="screenshot-frame">
-              <img src="/images/run-diary/plan.svg" alt="トレーニングプラン画面のイメージ（以前の Web 版）" loading="lazy" />
-            </div>
-            <h4>トレーニングプラン</h4>
+            <h4>本番までの計画</h4>
             <p>目標レースに向けた 10 日分の練習プランを作ります</p>
           </div>
           
           <div class="screenshot-item">
             <div class="screenshot-frame">
-              <img src="/images/run-diary/suggestion.svg" alt="今日の提案画面のイメージ（以前の Web 版）" loading="lazy" />
+              <img src="/images/run-diary/app-run.webp" alt="走ったあとの記録の画面の見本。距離、ペース、心拍と、コーチのひと言が並ぶ" width="600" height="1320" loading="lazy" />
             </div>
-            <h4>今日の提案</h4>
-            <p>その日の体調と練習プランに合わせて、案を出します</p>
+            <h4>走ったあとの振り返り</h4>
+            <p>前の記録との差と、コーチのひと言を見られます</p>
+          </div>
+          
+          <div class="screenshot-item">
+            <div class="screenshot-frame">
+              <img src="/images/run-diary/app-coach.webp" alt="コーチに相談する画面の見本。今の計画と、質問の例が並ぶ" width="600" height="1320" loading="lazy" />
+            </div>
+            <h4>AIコーチに相談</h4>
+            <p>これまでの記録をふまえて、計画や練習の相談ができます</p>
           </div>
         </div>
       </div>
@@ -316,46 +278,6 @@ const garminFeatures = [
               <h4>体重・体組成</h4>
               <p>Garmin に体重の記録がある場合に、体重の推移を見るために使います。</p>
             </div>
-          </div>
-        </div>
-        
-        <div class="comparison-section">
-          <h3>Run DiaryとGarmin Connectの相互補完</h3>
-          <div class="comparison-table-wrapper">
-            <table class="comparison-table">
-              <thead>
-                <tr>
-                  <th>機能</th>
-                  <th>Garmin Connect</th>
-                  <th>Strava</th>
-                  <th>TrainingPeaks</th>
-                  <th>Run Diary</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td>データ記録</td>
-                  <td>✅</td>
-                  <td>✅</td>
-                  <td>✅</td>
-                  <td>✅（Garmin・Apple ヘルスケア・手入力など）</td>
-                </tr>
-                <tr>
-                  <td>AIトレーニング提案</td>
-                  <td>❌</td>
-                  <td>❌</td>
-                  <td>❌</td>
-                  <td>✅ 3 つの案</td>
-                </tr>
-                <tr>
-                  <td>AIチャットコーチ</td>
-                  <td>❌</td>
-                  <td>❌</td>
-                  <td>❌</td>
-                  <td>✅</td>
-                </tr>
-              </tbody>
-            </table>
           </div>
         </div>
         
@@ -526,6 +448,14 @@ const garminFeatures = [
     text-decoration: underline;
   }
   
+  .app-icon {
+    display: block;
+    width: 96px;
+    height: 96px;
+    border-radius: 22px;
+    margin-bottom: 1rem;
+  }
+  
   /* Phone Mockup */
   .hero-image {
     display: flex;
@@ -534,7 +464,7 @@ const garminFeatures = [
   
   .phone-mockup.large {
     width: 320px;
-    height: 640px;
+    height: auto;
     background: linear-gradient(135deg, #1a1a2e, #16213e);
     border-radius: 44px;
     padding: 12px;
@@ -543,121 +473,16 @@ const garminFeatures = [
   
   .phone-screen {
     width: 100%;
-    height: 100%;
+    height: auto;
     background: #0f172a;
     border-radius: 32px;
     overflow: hidden;
   }
   
-  .screen-header {
-    padding: 0.75rem 1.5rem;
-    text-align: center;
-  }
-  
-  .time {
-    color: white;
-    font-size: 0.875rem;
-    font-weight: 600;
-  }
-  
-  .app-ui {
-    padding: 0 1rem 1rem;
-  }
-  
-  .app-nav {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 1rem 0;
-    color: white;
-  }
-  
-  .app-title {
-    font-weight: 600;
-    font-size: 1.1rem;
-  }
-  
-  .run-card {
-    background: linear-gradient(135deg, var(--color-primary), var(--color-primary-dark));
-    border-radius: var(--radius-lg);
-    padding: 1.5rem;
-    margin-bottom: 1rem;
-  }
-  
-  .run-date {
-    color: rgba(255, 255, 255, 0.8);
-    font-size: 0.875rem;
-    margin-bottom: 1rem;
-  }
-  
-  .run-stats {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 1rem;
-    text-align: center;
-  }
-  
-  .stat-value {
-    font-size: 1.5rem;
-    font-weight: 700;
-    color: white;
-  }
-  
-  .stat-label {
-    font-size: 0.75rem;
-    color: rgba(255, 255, 255, 0.7);
-  }
-  
-  .weekly-bar {
-    background: rgba(255, 255, 255, 0.08);
-    border-radius: var(--radius-md);
-    padding: 0.6rem 0.75rem;
-    margin-bottom: 0.75rem;
-  }
-
-  .weekly-label {
-    color: rgba(255, 255, 255, 0.6);
-    font-size: 0.65rem;
-    margin-bottom: 0.3rem;
-  }
-
-  .weekly-progress {
-    height: 5px;
-    background: rgba(255, 255, 255, 0.15);
-    border-radius: 3px;
-    margin-bottom: 0.25rem;
-  }
-
-  .weekly-fill {
-    width: 65%;
-    height: 100%;
-    background: linear-gradient(90deg, #3b82f6, #10b981);
-    border-radius: 3px;
-  }
-
-  .weekly-text {
-    color: rgba(255, 255, 255, 0.8);
-    font-size: 0.65rem;
-    font-weight: 600;
-  }
-
-  .ai-chat {
-    display: flex;
-    gap: 0.75rem;
-    background: rgba(255, 255, 255, 0.1);
-    border-radius: var(--radius-lg);
-    padding: 1rem;
-  }
-  
-  .ai-avatar {
-    font-size: 1.5rem;
-    flex-shrink: 0;
-  }
-  
-  .ai-message p {
-    color: white;
-    font-size: 0.8rem;
-    line-height: 1.5;
+  .phone-screen img {
+    display: block;
+    width: 100%;
+    height: auto;
   }
   
   @media (max-width: 960px) {
@@ -674,13 +499,18 @@ const garminFeatures = [
       justify-content: center;
     }
     
+    .app-icon {
+      margin-left: auto;
+      margin-right: auto;
+    }
+    
     .hero-image {
       order: -1;
     }
     
     .phone-mockup.large {
       width: 280px;
-      height: 560px;
+      height: auto;
     }
   }
   
@@ -1061,62 +891,6 @@ const garminFeatures = [
     font-size: 0.875rem;
     color: rgba(255, 255, 255, 0.75);
     line-height: 1.6;
-  }
-  
-  .comparison-section {
-    margin-bottom: 4rem;
-  }
-  
-  .comparison-section h3 {
-    text-align: center;
-    font-size: 1.5rem;
-    margin-bottom: 2rem;
-    color: white;
-  }
-  
-  .comparison-table-wrapper {
-    overflow-x: auto;
-  }
-  
-  .comparison-table {
-    width: 100%;
-    border-collapse: collapse;
-    background: rgba(255, 255, 255, 0.08);
-    border-radius: var(--radius-lg);
-    overflow: hidden;
-  }
-  
-  .comparison-table th,
-  .comparison-table td {
-    padding: 1rem 1.5rem;
-    text-align: center;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-  }
-  
-  .comparison-table th {
-    background: rgba(96, 165, 250, 0.2);
-    color: #60a5fa;
-    font-weight: 600;
-  }
-  
-  .comparison-table th:first-child,
-  .comparison-table td:first-child {
-    text-align: left;
-  }
-  
-  .comparison-table td {
-    color: rgba(255, 255, 255, 0.9);
-  }
-  
-  .comparison-table tr:last-child td {
-    border-bottom: none;
-  }
-  
-  .comparison-table th:last-child,
-  .comparison-table td:last-child {
-    background: rgba(96, 165, 250, 0.1);
-    color: #60a5fa;
-    font-weight: 600;
   }
   
   .user-story {
