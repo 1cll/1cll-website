@@ -7,86 +7,87 @@ const features = [
   {
     icon: '🤖',
     title: 'AIランニングコーチ',
-    description: 'Google Gemini AIを搭載。あなたのトレーニングデータを分析し、パーソナライズされたアドバイスを提供します。質問に答え、モチベーションを維持するお手伝いをします。',
-  },
-  {
-    icon: '📸',
-    title: 'スクリーンショット自動取り込み',
-    description: 'ランニングアプリのスクリーンショットをアップロードするだけで、距離・タイム・ペースなどを自動認識。面倒な手入力は不要です。',
+    description: '走った記録をふまえて、Google の AI「Gemini」が相談に答え、今日の提案や振り返りを作ります。記録を Google に送るのは、アプリの画面で同意した場合だけです。',
   },
   {
     icon: '📅',
-    title: '週間トレーニングプラン',
-    description: '目標レースや現在の走力に基づいて、最適な週間トレーニングプランを自動生成。無理なく着実にレベルアップできます。',
+    title: '練習プラン',
+    description: '目標レースと最近の記録をもとに、10 日分の練習メニューを作ります。走れる曜日にも合わせます。',
   },
   {
     icon: '🎯',
-    title: 'ペーシング戦略',
-    description: '目標タイムに向けた最適なペース配分を提案。前半抑えめ、後半勝負など、レース展開をシミュレーションできます。',
+    title: 'レースのペース配分',
+    description: '目標タイムから、区間ごとの通過タイムを計算します。一定のペースと、後半を上げるペースを比べられます。',
   },
   {
     icon: '⌚',
-    title: 'Garmin/Apple Watch対応',
-    description: 'Garmin ConnectやApple Watchのデータと連携。より詳細なトレーニング分析が可能になります。',
+    title: 'Garmin・Apple ヘルスケア連携',
+    description: 'つなぐと、走った記録が自動で入ります。睡眠や心拍変動も、練習の提案の材料にできます。',
+  },
+  {
+    icon: '📸',
+    title: 'スクリーンショットの読み取り',
+    description: 'ほかのランニングアプリの結果画面から、距離・タイム・心拍などを AI が読み取ります。手で入力する手間を減らせます。',
   },
   {
     icon: '📊',
-    title: '詳細な統計・分析',
-    description: '月間・年間の走行距離、平均ペースの推移、目標達成率など、あなたの成長を可視化します。',
+    title: '週・月・年の振り返り',
+    description: '走った距離やペースの推移を、週・月・年ごとに見返せます。',
   },
 ];
 
 const useCases = [
   {
     title: 'マラソン完走を目指すランナー',
-    description: '初めてのフルマラソン完走に向けて、無理のないトレーニングプランを提案。レース当日までの不安を解消します。',
+    description: '初めてのフルマラソンに向けて、レースの日から逆算した練習プランを作ります。',
     icon: '🏃‍♂️',
   },
   {
     title: 'サブ4・サブ3.5を目指す中級ランナー',
-    description: '現在のタイムから目標タイムへのギャップを分析し、具体的な改善ポイントとトレーニングメニューを提案します。',
+    description: '最近の記録からの予測タイムと目標タイムの差を見ながら、練習メニューを決められます。',
     icon: '🏅',
   },
   {
     title: '記録を管理したいランナー',
-    description: 'スクリーンショット一枚で簡単記録。過去の走行履歴を振り返り、成長を実感できます。',
+    description: 'Garmin や Apple ヘルスケア、スクリーンショットから記録をまとめ、これまでの走りを振り返れます。',
     icon: '📝',
   },
 ];
 
 const techStack = [
-  { name: 'Next.js', description: 'Reactベースのフレームワーク' },
-  { name: 'Firebase', description: 'バックエンド・認証・データベース' },
-  { name: 'Google Gemini AI', description: 'AIコーチ機能' },
+  { name: 'Swift / SwiftUI', description: 'iPhone アプリ' },
+  { name: 'Node.js / PostgreSQL', description: '日本国内の自社管理サーバーとデータベース' },
+  { name: 'Firebase Authentication', description: 'ログインの確認' },
+  { name: 'Google Gemini（Vertex AI）', description: 'AI コーチの機能' },
 ];
 
 const garminFeatures = [
   {
     icon: '🧠',
-    title: 'AIによるスマートトレーニング提案',
-    description: 'Garminのワークアウト履歴を分析し、毎日3つのトレーニング案（攻め/標準/回復）を提案。過去7日間のトレーニング負荷と睡眠・HRVデータを考慮した科学的な推奨を行います。',
+    title: '記録をふまえた今日の提案',
+    description: '直近の練習と、睡眠・心拍変動などをもとに、練習プランに沿った案・一段強い案・軽めの案の 3 つを出します。',
   },
   {
     icon: '📊',
-    title: '動的ペースゾーン補正',
-    description: 'レース結果に基づく従来のVDOT計算とは異なり、Run Diaryは直近30日間のGarminデータを使用してペースゾーンを継続的に再計算。レースから数ヶ月経っても正確なゾーンを維持します。',
+    title: '記録に合わせたペースの目安',
+    description: '最近のレースや速く走った記録から今の走力を計算し、ジョグやポイント練習のペースの目安を出します。',
   },
   {
     icon: '🎯',
-    title: 'レースペーシング戦略',
-    description: 'トレーニングデータから現実的なフィニッシュタイムを予測し、5km毎のスプリット戦略を生成。天気予報（気温・湿度）に応じたペース調整アドバイスも提供します。',
+    title: 'レースの予測タイム',
+    description: '最近の記録からフィニッシュタイムを予測し、目標との差を見せます。',
   },
   {
     icon: '💬',
-    title: 'コンテキスト認識型AIチャット',
-    description: '一般的なAIチャットボットとは異なり、質問内容に応じてGarminデータを動的に参照。週間プラン、疲労度、故障の懸念など—AIが関連データのみを取得してパーソナライズされた回答を提供します。',
+    title: '記録をふまえた AI への相談',
+    description: '最近の練習、練習プラン、登録した故障などをふまえて、AI が相談に答えます。',
   },
 ];
 ---
 
 <Layout 
   title="Run Diary - AIコーチ付きランニング日誌" 
-  description="Run DiaryはAIコーチ付きランニング日誌アプリ。スクリーンショットからの自動ログ取り込み、週間トレーニングプラン自動生成、目標レースに向けたペーシング戦略でマラソン完走をサポートします。"
+  description="Run DiaryはAIコーチ付きランニング日誌アプリ。目標レースまでの練習プラン、記録をふまえた相談、GarminやApple ヘルスケアとの連携で、マラソンに向けた練習を支えます。iPhoneアプリを準備中です。"
 >
   <Header currentPath="/products/run-diary" />
   
@@ -105,13 +106,14 @@ const garminFeatures = [
               目標達成までの道のりをサポートします。
             </p>
             <div class="hero-buttons">
-              <a href="https://run-diary-2026.web.app" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
-                今すぐ使う（無料）
+              <a href="/contact" class="btn btn-primary">
+                お問い合わせ
               </a>
               <a href="#features" class="btn btn-secondary">
                 機能を見る
               </a>
             </div>
+            <p class="release-note">iPhone アプリは準備中です。App Store ではまだ公開していません。</p>
           </div>
           
           <div class="hero-image">
@@ -188,41 +190,41 @@ const garminFeatures = [
     <section class="section screenshots">
       <div class="container">
         <div class="section-title">
-          <h2>アプリ画面</h2>
-          <p>実際のアプリ画面をご覧ください</p>
+          <h2>画面のイメージ</h2>
+          <p>以前の Web 版の画面をもとにしたイメージです。準備中の iPhone アプリとは見た目が違います</p>
         </div>
         
         <div class="screenshots-grid">
           <div class="screenshot-item">
             <div class="screenshot-frame">
-              <img src="/images/run-diary/coach.svg" alt="AIコーチ相談画面" loading="lazy" />
+              <img src="/images/run-diary/coach.svg" alt="AIコーチ相談画面のイメージ（以前の Web 版）" loading="lazy" />
             </div>
             <h4>AIコーチに相談</h4>
-            <p>過去のログを踏まえて、振り返りや計画の相談ができます</p>
+            <p>これまでの記録をふまえて、振り返りや計画の相談ができます</p>
           </div>
           
           <div class="screenshot-item">
             <div class="screenshot-frame">
-              <img src="/images/run-diary/history.svg" alt="トレーニング実績画面" loading="lazy" />
+              <img src="/images/run-diary/history.svg" alt="トレーニング実績画面のイメージ（以前の Web 版）" loading="lazy" />
             </div>
             <h4>トレーニング実績</h4>
-            <p>ワークアウト・リカバリー・バイタルデータを一覧表示</p>
+            <p>走った記録を一覧で見て、1 本ずつ振り返れます</p>
           </div>
           
           <div class="screenshot-item">
             <div class="screenshot-frame">
-              <img src="/images/run-diary/plan.svg" alt="トレーニングプラン画面" loading="lazy" />
+              <img src="/images/run-diary/plan.svg" alt="トレーニングプラン画面のイメージ（以前の Web 版）" loading="lazy" />
             </div>
             <h4>トレーニングプラン</h4>
-            <p>目標レースに向けた10日間プランを自動生成</p>
+            <p>目標レースに向けた 10 日分の練習プランを作ります</p>
           </div>
           
           <div class="screenshot-item">
             <div class="screenshot-frame">
-              <img src="/images/run-diary/suggestion.svg" alt="今日の提案画面" loading="lazy" />
+              <img src="/images/run-diary/suggestion.svg" alt="今日の提案画面のイメージ（以前の Web 版）" loading="lazy" />
             </div>
             <h4>今日の提案</h4>
-            <p>コンディションに合わせた最適なトレーニングを提案</p>
+            <p>その日の体調と練習プランに合わせて、案を出します</p>
           </div>
         </div>
       </div>
@@ -253,7 +255,7 @@ const garminFeatures = [
       <div class="container">
         <div class="section-title">
           <h2>⌚ Garmin Connect連携</h2>
-          <p>Garminデータの可能性をAI分析で最大限に引き出す</p>
+          <p>Garmin の記録を、次の練習を決める材料に</p>
         </div>
         
         <div class="garmin-intro">
@@ -263,9 +265,9 @@ const garminFeatures = [
             「次に何をすべきか？」という重要な質問に対する答えを見つけるのに苦労しています。
           </p>
           <p>
-            Run DiaryはAI分析をGarminデータに適用することでこのギャップを埋め、
-            過去のレース結果だけでなく現在のフィットネス状態に適応した
-            パーソナライズドコーチングを提供します。
+            Run Diary は、Garmin の記録と、登録した目標レースや練習プランをもとに、
+            今日の練習の案を出し、相談に答えます。
+            AI に記録を送るのは、アプリの画面で同意した場合だけです。
           </p>
         </div>
         
@@ -281,38 +283,38 @@ const garminFeatures = [
         
         <div class="garmin-data-section">
           <h3>Garmin Connectから取得するデータ</h3>
-          <p class="data-intro">Run Diaryはパーソナライズドコーチングを提供するために以下のデータタイプを要求します。すべてのデータは安全に処理され、トレーニング体験の向上のためにのみ使用されます。</p>
+          <p class="data-intro">Garmin の画面で許可した場合に、次のデータを受け取ります。広告には使わず、売ることもありません。くわしくは<a href="/privacy">プライバシーポリシー</a>をご覧ください。</p>
           
           <div class="data-grid">
             <div class="data-card">
               <div class="data-icon">🏃</div>
               <h4>アクティビティ</h4>
-              <p>距離、時間、ペース、心拍数、ケイデンスを含むランニングワークアウトを分析し、トレーニングパターンと進捗を把握します。</p>
+              <p>距離、時間、ペース、心拍数、ケイデンス、GPS の軌跡。記録の表示と、練習の振り返りに使います。</p>
             </div>
             <div class="data-card">
               <div class="data-icon">😴</div>
-              <h4>睡眠データ</h4>
-              <p>睡眠時間と品質指標を考慮し、回復状況をトレーニング推奨に反映します。</p>
+              <h4>睡眠</h4>
+              <p>睡眠時間、睡眠ステージ、睡眠スコア。練習の提案の材料にします。</p>
             </div>
             <div class="data-card">
               <div class="data-icon">❤️</div>
-              <h4>心拍変動（HRV）</h4>
-              <p>HRV測定値から生理学的レディネスを評価し、オーバートレーニングを防止します。</p>
-            </div>
-            <div class="data-card">
-              <div class="data-icon">📈</div>
-              <h4>VO2 Max推定値</h4>
-              <p>フィットネスレベル推定値を使用してペースゾーンとレース予測を動的に調整します。</p>
-            </div>
-            <div class="data-card">
-              <div class="data-icon">⚡</div>
-              <h4>トレーニング負荷</h4>
-              <p>累積トレーニングストレスを把握し、ワークアウト強度と回復期間のバランスを取ります。</p>
+              <h4>安静時心拍・心拍変動（HRV）</h4>
+              <p>いつもの自分の値との違いを見るために使います。</p>
             </div>
             <div class="data-card">
               <div class="data-icon">🔋</div>
-              <h4>Body Battery / レディネス</h4>
-              <p>日々のエネルギーレベルに基づいて適切なトレーニング強度を推奨します。</p>
+              <h4>Body Battery・ストレス</h4>
+              <p>その日の練習の強さを考える材料にします。</p>
+            </div>
+            <div class="data-card">
+              <div class="data-icon">👟</div>
+              <h4>1 日の活動</h4>
+              <p>歩数、消費カロリーなど。1 日の動きを見るために使います。</p>
+            </div>
+            <div class="data-card">
+              <div class="data-icon">⚖️</div>
+              <h4>体重・体組成</h4>
+              <p>Garmin に体重の記録がある場合に、体重の推移を見るために使います。</p>
             </div>
           </div>
         </div>
@@ -336,35 +338,21 @@ const garminFeatures = [
                   <td>✅</td>
                   <td>✅</td>
                   <td>✅</td>
-                  <td>✅（Garmin経由）</td>
+                  <td>✅（Garmin・Apple ヘルスケア・手入力など）</td>
                 </tr>
                 <tr>
                   <td>AIトレーニング提案</td>
                   <td>❌</td>
                   <td>❌</td>
                   <td>❌</td>
-                  <td>✅ 毎日3案</td>
-                </tr>
-                <tr>
-                  <td>動的ペースゾーン</td>
-                  <td>❌</td>
-                  <td>❌</td>
-                  <td>❌</td>
-                  <td>✅ 直近30日反映</td>
+                  <td>✅ 3 つの案</td>
                 </tr>
                 <tr>
                   <td>AIチャットコーチ</td>
                   <td>❌</td>
                   <td>❌</td>
                   <td>❌</td>
-                  <td>✅ 10種類のコーチ性格</td>
-                </tr>
-                <tr>
-                  <td>多言語AI対応</td>
-                  <td>❌</td>
-                  <td>❌</td>
-                  <td>❌</td>
-                  <td>✅ 日本語/英語</td>
+                  <td>✅</td>
                 </tr>
               </tbody>
             </table>
@@ -387,17 +375,17 @@ const garminFeatures = [
             <div class="benefit-card">
               <div class="benefit-icon">🔗</div>
               <h4>デバイス価値の向上</h4>
-              <p>Run Diaryが生データを実用的なインサイトに変換することで、Garminデバイスの価値がさらに高まります。</p>
+              <p>Garmin で記録したデータを、次の練習を決める材料として使えます。</p>
             </div>
             <div class="benefit-card">
               <div class="benefit-icon">📊</div>
               <h4>データ活用の促進</h4>
-              <p>収集されたデータがAI分析を通じて実践的なアドバイスに変換されます。</p>
+              <p>走った記録だけでなく、睡眠や心拍変動も、練習の提案の材料にします。</p>
             </div>
             <div class="benefit-card">
               <div class="benefit-icon">🎯</div>
-              <h4>ユーザーエンゲージメント</h4>
-              <p>毎日のAI提案により、Garminデバイスの使用継続率と定着率が向上します。</p>
+              <h4>毎日のきっかけづくり</h4>
+              <p>今日の提案や振り返りが、Garmin での記録を続けるきっかけになることを目指しています。</p>
             </div>
           </div>
         </div>
@@ -409,14 +397,14 @@ const garminFeatures = [
       <div class="container">
         <div class="section-title">
           <h2>使い方</h2>
-          <p>3ステップで簡単スタート</p>
+          <p>使い始めるまでの 3 つのステップ</p>
         </div>
         
         <div class="steps">
           <div class="step">
             <div class="step-number">1</div>
             <h3>アカウント作成</h3>
-            <p>Googleアカウントで簡単登録。すぐに使い始められます。</p>
+            <p>Google か Apple のアカウントで登録します。</p>
           </div>
           
           <div class="step-arrow">→</div>
@@ -424,7 +412,7 @@ const garminFeatures = [
           <div class="step">
             <div class="step-number">2</div>
             <h3>走行記録を追加</h3>
-            <p>スクリーンショットをアップロード、または手動で入力。AIが自動でデータを読み取ります。</p>
+            <p>Garmin や Apple ヘルスケアとつなぐと自動で入ります。アプリでの計測、手入力、スクリーンショットの読み取りもできます。</p>
           </div>
           
           <div class="step-arrow">→</div>
@@ -432,7 +420,7 @@ const garminFeatures = [
           <div class="step">
             <div class="step-number">3</div>
             <h3>AIコーチに相談</h3>
-            <p>トレーニングの悩み、ペース配分、食事など何でも相談。パーソナライズされたアドバイスが得られます。</p>
+            <p>AI への送信に同意すると、練習の悩みやペース配分を、記録をふまえて相談できます。医療の助言ではありません。</p>
           </div>
         </div>
       </div>
@@ -443,7 +431,7 @@ const garminFeatures = [
       <div class="container">
         <div class="section-title">
           <h2>技術スタック</h2>
-          <p>最新のテクノロジーで構築</p>
+          <p>Run Diary を動かしている技術</p>
         </div>
         
         <div class="tech-grid">
@@ -461,10 +449,10 @@ const garminFeatures = [
     <section class="section cta">
       <div class="container">
         <div class="cta-content">
-          <h2>今すぐRun Diaryを始めよう</h2>
-          <p>無料でアカウントを作成し、AIコーチと一緒にトレーニングを始めましょう。</p>
-          <a href="https://run-diary-2026.web.app" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
-            無料で始める →
+          <h2>iPhone アプリを準備中です</h2>
+          <p>App Store ではまだ公開していません。Run Diary についてのご質問は、お問い合わせからどうぞ。</p>
+          <a href="/contact" class="btn btn-primary">
+            お問い合わせ
           </a>
         </div>
       </div>
@@ -525,6 +513,17 @@ const garminFeatures = [
     display: flex;
     gap: 1rem;
     flex-wrap: wrap;
+  }
+  
+  .release-note {
+    margin-top: 1rem;
+    font-size: 0.9375rem;
+    color: var(--color-text-light);
+  }
+  
+  .data-intro a {
+    color: inherit;
+    text-decoration: underline;
   }
   
   /* Phone Mockup */

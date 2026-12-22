@@ -7,86 +7,87 @@ const features = [
   {
     icon: '🤖',
     title: 'AI Running Coach',
-    description: 'Powered by Google Gemini AI. Analyzes your training data and provides personalized advice. Answers your questions and helps maintain motivation.',
-  },
-  {
-    icon: '📸',
-    title: 'Auto Screenshot Import',
-    description: 'Just upload a screenshot from your running app. Distance, time, and pace are automatically recognized. No manual entry needed.',
+    description: 'Google\'s Gemini AI answers your questions and creates daily suggestions and reviews based on your runs. We send your records to Google only if you agree in the app.',
   },
   {
     icon: '📅',
-    title: 'Weekly Training Plans',
-    description: 'Auto-generated weekly training plans based on your goal race and current fitness level. Progress steadily without overtraining.',
+    title: 'Training Plans',
+    description: 'Creates a 10-day training plan from your goal race and recent runs, arranged around the days you can run.',
   },
   {
     icon: '🎯',
-    title: 'Pacing Strategy',
-    description: 'Optimal pace distribution for your goal time. Simulate race scenarios like conservative starts and negative splits.',
+    title: 'Race Pacing',
+    description: 'Calculates split times from your target time. You can compare an even pace with a faster second half.',
   },
   {
     icon: '⌚',
-    title: 'Garmin/Apple Watch Support',
-    description: 'Sync with Garmin Connect and Apple Watch data for more detailed training analysis.',
+    title: 'Garmin and Apple Health',
+    description: 'Connect them to import your runs automatically. Sleep and heart rate variability can also be used for training suggestions.',
+  },
+  {
+    icon: '📸',
+    title: 'Reading Screenshots',
+    description: 'AI reads distance, time, heart rate, and more from the result screens of other running apps, so there is less to type.',
   },
   {
     icon: '📊',
-    title: 'Detailed Statistics',
-    description: 'Visualize your growth with monthly/yearly mileage, average pace trends, and goal achievement rates.',
+    title: 'Weekly, Monthly, and Yearly Reviews',
+    description: 'Look back on your distance and pace trends by week, month, and year.',
   },
 ];
 
 const useCases = [
   {
     title: 'Marathon Beginners',
-    description: 'Get a reasonable training plan for your first marathon finish. Reduce pre-race anxiety with AI guidance.',
+    description: 'Creates a training plan that works back from race day for your first marathon.',
     icon: '🏃‍♂️',
   },
   {
     title: 'Intermediate Runners',
-    description: 'Targeting sub-4 or sub-3:30? Analyze the gap from your current time and get specific improvement points and training menus.',
+    description: 'Targeting sub-4 or sub-3:30? See the gap between your target and the time predicted from recent runs as you choose your workouts.',
     icon: '🏅',
   },
   {
     title: 'Log Enthusiasts',
-    description: 'Easy logging with just one screenshot. Review your running history and feel your progress.',
+    description: 'Bring together runs from Garmin, Apple Health, and screenshots, and look back on your running history.',
     icon: '📝',
   },
 ];
 
 const techStack = [
-  { name: 'Next.js', description: 'React-based framework' },
-  { name: 'Firebase', description: 'Backend, auth & database' },
-  { name: 'Google Gemini AI', description: 'AI coach functionality' },
+  { name: 'Swift / SwiftUI', description: 'iPhone app' },
+  { name: 'Node.js / PostgreSQL', description: 'Servers and database we manage in Japan' },
+  { name: 'Firebase Authentication', description: 'Sign-in verification' },
+  { name: 'Google Gemini (Vertex AI)', description: 'AI coach features' },
 ];
 
 const garminFeatures = [
   {
     icon: '🧠',
-    title: 'AI-Powered Smart Training Suggestions',
-    description: 'Analyzes your Garmin workout history and provides 3 daily training options (aggressive/standard/recovery). Considers training load, sleep, and HRV data from the past 7 days for safe, science-based recommendations.',
+    title: 'Today\'s Suggestions Based on Your Records',
+    description: 'Uses your recent training, sleep, heart rate variability, and more to offer three options: one that follows your plan, one that is a step harder, and an easier one.',
   },
   {
     icon: '📊',
-    title: 'Dynamic Pace Zone Adjustment',
-    description: 'Unlike traditional VDOT calculations based on race results, Run Diary continuously recalibrates your pace zones using the last 30 days of Garmin data, ensuring accuracy even months after your last race.',
+    title: 'Pace Guides That Follow Your Records',
+    description: 'Calculates your current fitness from recent races and fast runs, and shows guide paces for easy runs and workouts.',
   },
   {
     icon: '🎯',
-    title: 'Race Pacing Strategy',
-    description: 'Predicts realistic finish times from your training data and generates 5km split strategies. Provides pace adjustment advice based on weather forecasts (temperature, humidity).',
+    title: 'Predicted Race Times',
+    description: 'Predicts your finish time from recent runs and shows the gap to your target.',
   },
   {
     icon: '💬',
-    title: 'Context-Aware AI Chat',
-    description: 'Unlike generic AI chatbots, Run Diary dynamically references your Garmin data based on your questions. Ask about weekly plans, fatigue levels, or injury concerns—AI retrieves only relevant data for personalized responses.',
+    title: 'AI Chat Based on Your Records',
+    description: 'The AI answers your questions based on your recent training, training plan, and injuries you have registered.',
   },
 ];
 ---
 
 <Layout 
   title="Run Diary - AI-Powered Running Journal" 
-  description="Run Diary is an AI-powered running journal app. Features include auto log import from screenshots, weekly training plan generation, and pacing strategies for your goal race."
+  description="Run Diary supports your marathon training with plans for your goal race, an AI coach that answers based on your records, and Garmin and Apple Health integration. The iPhone app is in preparation."
   lang="en"
 >
   <Header currentPath="/en/products/run-diary" lang="en" />
@@ -106,13 +107,14 @@ const garminFeatures = [
               supporting you on your journey to achieve your goals.
             </p>
             <div class="hero-buttons">
-              <a href="https://run-diary-2026.web.app" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
-                Try Free Now
+              <a href="/en/contact" class="btn btn-primary">
+                Contact Us
               </a>
               <a href="#features" class="btn btn-secondary">
                 View Features
               </a>
             </div>
+            <p class="release-note">The iPhone app is in preparation and is not yet available on the App Store. The app is in Japanese.</p>
           </div>
           
           <div class="hero-image">
@@ -189,14 +191,14 @@ const garminFeatures = [
     <section class="section screenshots">
       <div class="container">
         <div class="section-title">
-          <h2>App Screenshots</h2>
-          <p>See the actual app in action</p>
+          <h2>Screen Images</h2>
+          <p>These images are based on an earlier web version. The iPhone app in preparation looks different</p>
         </div>
         
         <div class="screenshots-grid">
           <div class="screenshot-item">
             <div class="screenshot-frame">
-              <img src="/images/run-diary/en/coach.svg" alt="AI Coach Screen" loading="lazy" />
+              <img src="/images/run-diary/en/coach.svg" alt="Image of the AI coach screen (earlier web version)" loading="lazy" />
             </div>
             <h4>Ask AI Coach</h4>
             <p>Get advice based on your training history</p>
@@ -204,26 +206,26 @@ const garminFeatures = [
           
           <div class="screenshot-item">
             <div class="screenshot-frame">
-              <img src="/images/run-diary/en/history.svg" alt="Training History Screen" loading="lazy" />
+              <img src="/images/run-diary/en/history.svg" alt="Image of the training history screen (earlier web version)" loading="lazy" />
             </div>
             <h4>Training History</h4>
-            <p>View workouts, recovery, and vital data</p>
+            <p>See your runs in a list and review them one by one</p>
           </div>
           
           <div class="screenshot-item">
             <div class="screenshot-frame">
-              <img src="/images/run-diary/en/plan.svg" alt="Training Plan Screen" loading="lazy" />
+              <img src="/images/run-diary/en/plan.svg" alt="Image of the training plan screen (earlier web version)" loading="lazy" />
             </div>
             <h4>Training Plan</h4>
-            <p>Auto-generated 10-day plans for your goal race</p>
+            <p>Creates a 10-day training plan for your goal race</p>
           </div>
           
           <div class="screenshot-item">
             <div class="screenshot-frame">
-              <img src="/images/run-diary/en/suggestion.svg" alt="Today's Suggestion Screen" loading="lazy" />
+              <img src="/images/run-diary/en/suggestion.svg" alt="Image of the today's suggestion screen (earlier web version)" loading="lazy" />
             </div>
             <h4>Today's Suggestion</h4>
-            <p>Optimal training based on your condition</p>
+            <p>Options that fit your condition and training plan that day</p>
           </div>
         </div>
       </div>
@@ -254,7 +256,7 @@ const garminFeatures = [
       <div class="container">
         <div class="section-title">
           <h2>⌚ Garmin Connect Integration</h2>
-          <p>Unlock the full potential of your Garmin data with AI-powered insights</p>
+          <p>Use your Garmin records to decide your next workout</p>
         </div>
         
         <div class="garmin-intro">
@@ -264,8 +266,8 @@ const garminFeatures = [
             interpret this data and answer the crucial question: "What should I do next?"
           </p>
           <p>
-            Run Diary bridges this gap by applying AI analysis to your Garmin data, providing 
-            personalized coaching that adapts to your current fitness state—not just historical race results.
+            Run Diary uses your Garmin records together with your goal race and training plan to suggest
+            today's workout and answer your questions. We send your records to the AI only if you agree in the app.
           </p>
         </div>
         
@@ -281,38 +283,38 @@ const garminFeatures = [
         
         <div class="garmin-data-section">
           <h3>Data We Request from Garmin Connect</h3>
-          <p class="data-intro">Run Diary requests the following data types to provide personalized coaching. All data is processed securely and used solely to enhance your training experience.</p>
+          <p class="data-intro">We receive the following data if you allow it on Garmin's screen. We do not use it for advertising or sell it. See our <a href="/en/privacy">Privacy Policy</a> for details.</p>
           
           <div class="data-grid">
             <div class="data-card">
               <div class="data-icon">🏃</div>
               <h4>Activities</h4>
-              <p>Running workouts including distance, duration, pace, heart rate, and cadence to analyze training patterns and progress.</p>
+              <p>Distance, duration, pace, heart rate, cadence, and GPS tracks. Used to show your records and review your training.</p>
             </div>
             <div class="data-card">
               <div class="data-icon">😴</div>
-              <h4>Sleep Data</h4>
-              <p>Sleep duration and quality metrics to factor recovery status into training recommendations.</p>
+              <h4>Sleep</h4>
+              <p>Sleep duration, stages, and scores. Used for training suggestions.</p>
             </div>
             <div class="data-card">
               <div class="data-icon">❤️</div>
-              <h4>Heart Rate Variability (HRV)</h4>
-              <p>HRV measurements to assess physiological readiness and prevent overtraining.</p>
-            </div>
-            <div class="data-card">
-              <div class="data-icon">📈</div>
-              <h4>VO2 Max Estimates</h4>
-              <p>Fitness level estimates to dynamically adjust pace zones and race predictions.</p>
-            </div>
-            <div class="data-card">
-              <div class="data-icon">⚡</div>
-              <h4>Training Load</h4>
-              <p>Cumulative training stress to balance workout intensity and recovery periods.</p>
+              <h4>Resting Heart Rate and HRV</h4>
+              <p>Used to compare with your own usual values.</p>
             </div>
             <div class="data-card">
               <div class="data-icon">🔋</div>
-              <h4>Body Battery / Readiness</h4>
-              <p>Daily energy levels to recommend appropriate training intensity.</p>
+              <h4>Body Battery and Stress</h4>
+              <p>Used to help decide how hard to train that day.</p>
+            </div>
+            <div class="data-card">
+              <div class="data-icon">👟</div>
+              <h4>Daily Activity</h4>
+              <p>Steps, calories burned, and more. Used to see how active your day was.</p>
+            </div>
+            <div class="data-card">
+              <div class="data-icon">⚖️</div>
+              <h4>Body Weight and Composition</h4>
+              <p>Used to show your weight trend if you record your weight in Garmin.</p>
             </div>
           </div>
         </div>
@@ -336,35 +338,21 @@ const garminFeatures = [
                   <td>✅</td>
                   <td>✅</td>
                   <td>✅</td>
-                  <td>✅ (via Garmin)</td>
+                  <td>✅ (Garmin, Apple Health, manual entry, and more)</td>
                 </tr>
                 <tr>
                   <td>AI Training Suggestions</td>
                   <td>❌</td>
                   <td>❌</td>
                   <td>❌</td>
-                  <td>✅ 3 daily options</td>
-                </tr>
-                <tr>
-                  <td>Dynamic Pace Zones</td>
-                  <td>❌</td>
-                  <td>❌</td>
-                  <td>❌</td>
-                  <td>✅ Last 30 days</td>
+                  <td>✅ Three options</td>
                 </tr>
                 <tr>
                   <td>AI Chat Coach</td>
                   <td>❌</td>
                   <td>❌</td>
                   <td>❌</td>
-                  <td>✅ 10 coach personalities</td>
-                </tr>
-                <tr>
-                  <td>Multi-language AI</td>
-                  <td>❌</td>
-                  <td>❌</td>
-                  <td>❌</td>
-                  <td>✅ Japanese/English</td>
+                  <td>✅</td>
                 </tr>
               </tbody>
             </table>
@@ -387,17 +375,17 @@ const garminFeatures = [
             <div class="benefit-card">
               <div class="benefit-icon">🔗</div>
               <h4>Enhanced Device Value</h4>
-              <p>Run Diary makes Garmin devices more valuable by transforming raw data into actionable insights.</p>
+              <p>You can use the data you record with Garmin to decide your next workout.</p>
             </div>
             <div class="benefit-card">
               <div class="benefit-icon">📊</div>
               <h4>Data Utilization</h4>
-              <p>Collected data is converted into practical advice through AI analysis.</p>
+              <p>Sleep and heart rate variability, as well as your runs, are used to make training suggestions.</p>
             </div>
             <div class="benefit-card">
               <div class="benefit-icon">🎯</div>
-              <h4>User Engagement</h4>
-              <p>Daily AI suggestions increase Garmin device usage and retention rates.</p>
+              <h4>A Daily Prompt</h4>
+              <p>We aim for daily suggestions and reviews to give you a reason to keep recording with Garmin.</p>
             </div>
           </div>
         </div>
@@ -409,14 +397,14 @@ const garminFeatures = [
       <div class="container">
         <div class="section-title">
           <h2>How It Works</h2>
-          <p>Get started in 3 easy steps</p>
+          <p>Three steps to get started</p>
         </div>
         
         <div class="steps">
           <div class="step">
             <div class="step-number">1</div>
             <h3>Create Account</h3>
-            <p>Sign up with Google. Start using immediately.</p>
+            <p>Sign up with a Google or Apple account.</p>
           </div>
           
           <div class="step-arrow">→</div>
@@ -424,7 +412,7 @@ const garminFeatures = [
           <div class="step">
             <div class="step-number">2</div>
             <h3>Add Running Logs</h3>
-            <p>Upload screenshots or enter manually. AI automatically extracts the data.</p>
+            <p>Connect Garmin or Apple Health to import runs automatically. You can also track runs in the app, enter them by hand, or read them from screenshots.</p>
           </div>
           
           <div class="step-arrow">→</div>
@@ -432,7 +420,7 @@ const garminFeatures = [
           <div class="step">
             <div class="step-number">3</div>
             <h3>Ask AI Coach</h3>
-            <p>Training, pacing, nutrition - ask anything. Get personalized advice.</p>
+            <p>If you agree to sending your records to the AI, you can ask about training and pacing based on your records. This is not medical advice.</p>
           </div>
         </div>
       </div>
@@ -443,7 +431,7 @@ const garminFeatures = [
       <div class="container">
         <div class="section-title">
           <h2>Tech Stack</h2>
-          <p>Built with cutting-edge technology</p>
+          <p>The technology behind Run Diary</p>
         </div>
         
         <div class="tech-grid">
@@ -461,10 +449,10 @@ const garminFeatures = [
     <section class="section cta">
       <div class="container">
         <div class="cta-content">
-          <h2>Start Running with Run Diary Today</h2>
-          <p>Create a free account and start training with your AI coach.</p>
-          <a href="https://run-diary-2026.web.app" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
-            Get Started Free →
+          <h2>The iPhone App Is in Preparation</h2>
+          <p>It is not yet available on the App Store. If you have questions about Run Diary, please contact us.</p>
+          <a href="/en/contact" class="btn btn-primary">
+            Contact Us
           </a>
         </div>
       </div>
@@ -521,6 +509,17 @@ const garminFeatures = [
     display: flex;
     gap: 1rem;
     flex-wrap: wrap;
+  }
+  
+  .release-note {
+    margin-top: 1rem;
+    font-size: 0.9375rem;
+    color: var(--color-text-light);
+  }
+  
+  .data-intro a {
+    color: inherit;
+    text-decoration: underline;
   }
   
   /* Phone Mockup */
