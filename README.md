@@ -36,7 +36,7 @@ Creative Life Labo（1cll.com）の公式ウェブサイトです。Astroで構�
 ## 🛠️ セットアップ
 
 ### 必要条件
-- Node.js 20以上
+- Node.js 22.23.4 以上（22 系）
 - npm
 
 ### ローカル開発
